@@ -13,14 +13,19 @@ COPY --chown=node:node services ./services
 COPY --chown=node:node scripts ./scripts
 COPY --chown=node:node config ./config
 
-# npm is the verified package manager. The legacy-peer-deps flag is required by
-# the non-production web/mobile shells; no secrets are present in the image.
+# npm is the verified install-time package manager. The legacy-peer-deps flag
+# is required by the non-production web/mobile shells; no secrets are present
+# in the image. The global npm CLI bundled in the upstream Node base image is
+# removed after install because the runtime entrypoint uses node + tsx directly
+# and the bundled CLI's own dependency tree is outside this repository's lockfile.
 RUN npm ci --legacy-peer-deps --no-audit --no-fund \
-    && npm cache clean --force
+    && npm cache clean --force \
+    && rm -rf /usr/local/lib/node_modules/npm \
+    && rm -f /usr/local/bin/npm /usr/local/bin/npx
 
 USER node
 ENV NODE_ENV=development
 EXPOSE 4000 8123
 HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 CMD node -e "fetch('http://127.0.0.1:4000/health').then(function (r) { process.exit(r.ok ? 0 : 1); }).catch(function () { process.exit(1); })"
 
-CMD ["npm", "run", "start", "--workspace", "@vintora/api"]
+CMD ["node", "node_modules/tsx/dist/cli.mjs", "services/api/src/index.ts"]
