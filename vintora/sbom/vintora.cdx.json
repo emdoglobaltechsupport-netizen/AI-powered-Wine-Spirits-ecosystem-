@@ -1,10 +1,10 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:0aa72eb7-f942-59eb-8b21-6eaca404d09d",
+  "serialNumber": "urn:uuid:d3158893-07c9-5e3b-aaee-849451575b7a",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-25T15:20:59.336Z",
+    "timestamp": "2026-12-28T10:04:14.065Z",
     "tools": [
       {
         "vendor": "Vintora",
@@ -98,10 +98,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/code-frame@7.29.7#node_modules/@babel/code-frame",
+      "bom-ref": "pkg:npm/@babel/code-frame@7.29.20#node_modules/@babel/code-frame",
       "name": "@babel/code-frame",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/code-frame@7.29.7",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/code-frame@7.29.20",
       "licenses": [
         {
           "license": {
@@ -112,16 +112,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "02ea7b69439fa5b01483644e38937a230e5ff43301973bb4988926fe66a52d014dfd84203b8f300a3d0ac5adec10726f3d5160eec891faa4489f05dddaa8502b"
+          "content": "7ed8c50cbd9ca8ccefbcaff1e7d4a28dab508d93381374f76cf744ed2c8b7ab8c42afa15c10e8a64718da9a74f33be4658221635fea81f91e117ed333f56d520"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/compat-data@7.29.7#node_modules/@babel/compat-data",
+      "bom-ref": "pkg:npm/@babel/compat-data@7.29.17#node_modules/@babel/compat-data",
       "name": "@babel/compat-data",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/compat-data@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/compat-data@7.29.17",
       "licenses": [
         {
           "license": {
@@ -132,7 +132,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "968713910c8abf0204801cd5ae7f3af7779b73dec5d94f191e36d7c035c9e459f64c2a4dc1394a71a28b91d1e8a7973f89c38513baaded0f490b986728d6ba1a"
+          "content": "a42fc708d0759685d808b07d4bb14389e58a2625c7f0b25350616f5409beee15942818cbd3b11cbd5213347f4a957752fd34d26c28591d9098c7fc9a83a2db47"
         }
       ]
     },
@@ -218,10 +218,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/generator@7.29.14#node_modules/@babel/generator",
+      "bom-ref": "pkg:npm/@babel/generator@7.29.21#node_modules/@babel/generator",
       "name": "@babel/generator",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/generator@7.29.14",
+      "version": "7.29.21",
+      "purl": "pkg:npm/@babel/generator@7.29.21",
       "licenses": [
         {
           "license": {
@@ -232,16 +232,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a92639ea3816e499d25f3b9e90b56297acda390c4e0ad38789dafae4a91a301c3bef622e018dbc431e19ca401c0e7f3e151175e6a93cd17ccac2049cfd1616ea"
+          "content": "5d3bc408e831792c71027ed021bc42f72573fc57d0d55dce4eefca5ef3cc4f7a2e786dc13874e819596f451b7615857e75789e73143909cf8c6dc6d0f1029a07"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-annotate-as-pure@7.29.7#node_modules/@babel/helper-annotate-as-pure",
+      "bom-ref": "pkg:npm/@babel/helper-annotate-as-pure@7.29.17#node_modules/@babel/helper-annotate-as-pure",
       "name": "@babel/helper-annotate-as-pure",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-annotate-as-pure@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-annotate-as-pure@7.29.17",
       "licenses": [
         {
           "license": {
@@ -252,16 +252,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "3a82badb7f631cfb9240ea12d247d354a9f46ffad54e4d2c78aab819dd9430bb663952e30c2d248b77be73dd13aeabf680c7ef245aa48a58ebaf9ebcfaa75d8b"
+          "content": "7ef47ea7734db5900349a7a41fb47985572ff2ebf49030975a5ae8ed75651fcebb40e2c7b3ebb57ba355726097ed350934bf67a8857035ccf4526dc6968d2789"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-compilation-targets@7.29.13#node_modules/@babel/helper-compilation-targets",
+      "bom-ref": "pkg:npm/@babel/helper-compilation-targets@7.29.17#node_modules/@babel/helper-compilation-targets",
       "name": "@babel/helper-compilation-targets",
-      "version": "7.29.13",
-      "purl": "pkg:npm/@babel/helper-compilation-targets@7.29.13",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-compilation-targets@7.29.17",
       "licenses": [
         {
           "license": {
@@ -272,7 +272,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "f16c49e3f5667acde085a723f15389cb7356f1ec8788563fe2d854fcb481b81138ef4fa282347f8f5653367f1f57955d36b2f1ea25d4c22839dba51d3af7cfd3"
+          "content": "eae16a919b2d070d25491684affec736ea94447b9b5f806f9cdd056db2013456b9fe751c28ba79005b9b09c5256e293d988fd9b6ccf799d8e3a6aa05ddd56aac"
         }
       ]
     },
@@ -298,10 +298,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-create-class-features-plugin@7.29.13#node_modules/@babel/helper-create-class-features-plugin",
+      "bom-ref": "pkg:npm/@babel/helper-create-class-features-plugin@7.29.20#node_modules/@babel/helper-create-class-features-plugin",
       "name": "@babel/helper-create-class-features-plugin",
-      "version": "7.29.13",
-      "purl": "pkg:npm/@babel/helper-create-class-features-plugin@7.29.13",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/helper-create-class-features-plugin@7.29.20",
       "licenses": [
         {
           "license": {
@@ -312,7 +312,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "7e8f3f16be38fc3315ef51508e4fc70343699aeddba390c5a164c25b5761511f15c773457c055e132d136dc069b787be85dd9085d996826b291e8ffd8968fc44"
+          "content": "7a2dd52909cb1f7d31bac4777c3729a77fe36da1226f3c0e22224fac24fe9d01c042e59056b4e7ad68493033e33b9784dd8339c059d225a04a0600264e8e1910"
         }
       ]
     },
@@ -338,10 +338,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-create-regexp-features-plugin@7.29.14#node_modules/@babel/helper-create-regexp-features-plugin",
+      "bom-ref": "pkg:npm/@babel/helper-create-regexp-features-plugin@7.29.20#node_modules/@babel/helper-create-regexp-features-plugin",
       "name": "@babel/helper-create-regexp-features-plugin",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/helper-create-regexp-features-plugin@7.29.14",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/helper-create-regexp-features-plugin@7.29.20",
       "licenses": [
         {
           "license": {
@@ -352,7 +352,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "9cabf386e2cc3271471ec10da54661e0dd9ef8baa7283813d123226d2caff1a5bc16a18a58ca8b3bfcdd9d18c061caee1fd02de8b56271683b0e04dce883f336"
+          "content": "555f241e90476291bb362bed59caf974ecfd43006358009cc58574fcb58fe7a3cc5374d6976c36875db51312a7107290b80e66a2fe5cb845a560e835b440bd03"
         }
       ]
     },
@@ -438,10 +438,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-globals@7.29.7#node_modules/@babel/helper-globals",
+      "bom-ref": "pkg:npm/@babel/helper-globals@7.29.17#node_modules/@babel/helper-globals",
       "name": "@babel/helper-globals",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-globals@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-globals@7.29.17",
       "licenses": [
         {
           "license": {
@@ -452,16 +452,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "de7415500b6f90a1fdcda85f5a0c3de8973fb853a68c0084d64433f3613696a5a61c1823cdb365b02db69ee4137da86659e42d4eae6743fe0d9ddd80d708f8cc"
+          "content": "49e414c05947f211f5be35260457aac31b7a36c8e9d3530a1193ad64f27cea5a40e0605d6ffa347528630be0307fbbfbe3ffbce0a20bd51889e133898fa814f8"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-member-expression-to-functions@7.29.14#node_modules/@babel/helper-member-expression-to-functions",
+      "bom-ref": "pkg:npm/@babel/helper-member-expression-to-functions@7.29.18#node_modules/@babel/helper-member-expression-to-functions",
       "name": "@babel/helper-member-expression-to-functions",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/helper-member-expression-to-functions@7.29.14",
+      "version": "7.29.18",
+      "purl": "pkg:npm/@babel/helper-member-expression-to-functions@7.29.18",
       "licenses": [
         {
           "license": {
@@ -472,16 +472,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "16e4d29fc9972803fe6875e76e409842c400765108269b44badc1cd8d68f776f21c95aac8d10e606723610f257e870a874a22a3877dac901eab7140292ac2d84"
+          "content": "a3aa6f287eb66b084c2978234c35df29d50133a64868aa1ea8a1ee6620035909ce9771fe2fcbcba7909d2f90603120f9b1c51edb6d1181d159de37cab1684481"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-module-imports@7.29.7#node_modules/@babel/helper-module-imports",
+      "bom-ref": "pkg:npm/@babel/helper-module-imports@7.29.17#node_modules/@babel/helper-module-imports",
       "name": "@babel/helper-module-imports",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-module-imports@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-module-imports@7.29.17",
       "licenses": [
         {
           "license": {
@@ -492,16 +492,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "7a31f0ad0418726f719d38af4a19f62033a5233227377e005ec92fabd42272f0ad133ab5573725bbfb4a17c26ad4283c246d862fafc49a382c093ee55dea44de"
+          "content": "6cbc647ef5041de59285b69d2939bb11f0c2928b17661e8f8d611af5b6220aea1bdb87349e6dfcf1aadad87cfa2a2b066977be5c2b22e95c9f24d4898de514c2"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-module-transforms@7.29.14#node_modules/@babel/helper-module-transforms",
+      "bom-ref": "pkg:npm/@babel/helper-module-transforms@7.29.20#node_modules/@babel/helper-module-transforms",
       "name": "@babel/helper-module-transforms",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/helper-module-transforms@7.29.14",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/helper-module-transforms@7.29.20",
       "licenses": [
         {
           "license": {
@@ -512,16 +512,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "d970ef41577d24449a3a019ce234f6fe3aae4c03bba690399e84d942a1fe32667cf728c2cd270bc2d08f6d6b643d9ca52fe4cb591e3d2305a693e424451e06b0"
+          "content": "aca6b1088f4302b8b681ccfe85af82935e2cb603a1accb49e860db879236276d588da47aa639511b7842ad399793435599c0c95c7d0e61080f6a75b793d488f4"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-optimise-call-expression@7.29.7#node_modules/@babel/helper-optimise-call-expression",
+      "bom-ref": "pkg:npm/@babel/helper-optimise-call-expression@7.29.17#node_modules/@babel/helper-optimise-call-expression",
       "name": "@babel/helper-optimise-call-expression",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-optimise-call-expression@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-optimise-call-expression@7.29.17",
       "licenses": [
         {
           "license": {
@@ -532,16 +532,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "fa4986563713f51198ce80f077012a12f1a029edc162af8ed621b38c5b9b68d8191f06073fa96c17662085fe2412ebfd055eed60367dd776815bd6a6e982a89e"
+          "content": "dc3e81f88c4356a834b37a0b51eea9e67438558b4949e2cbcaf77d736770af155b778ba8c8f8d436adb7ba17e1ab6d648e1157da926ed798d570c05880bb2d8c"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-plugin-utils@7.29.7#node_modules/@babel/helper-plugin-utils",
+      "bom-ref": "pkg:npm/@babel/helper-plugin-utils@7.29.17#node_modules/@babel/helper-plugin-utils",
       "name": "@babel/helper-plugin-utils",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-plugin-utils@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-plugin-utils@7.29.17",
       "licenses": [
         {
           "license": {
@@ -552,16 +552,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "1bbb0762280f635ee83b94985a77c3ff4313070551efcd52fc923ae377bf26151881581613feb54a85b7347f4a5942b22aae4b561de7a627fdf5692dea3f3a27"
+          "content": "a5dced33ab433c9bb9d82632d3b7eb003d57a4302f9ddb713e13f27a171aacdbf93f2ab986eb569935577745c83da23be3dbd4209fafc46e8a616a151319fe96"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-remap-async-to-generator@7.29.7#node_modules/@babel/helper-remap-async-to-generator",
+      "bom-ref": "pkg:npm/@babel/helper-remap-async-to-generator@7.29.17#node_modules/@babel/helper-remap-async-to-generator",
       "name": "@babel/helper-remap-async-to-generator",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-remap-async-to-generator@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-remap-async-to-generator@7.29.17",
       "licenses": [
         {
           "license": {
@@ -572,16 +572,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "d7a00c896dba0db5d605baf707cc0da3328cd3274c2c1f3ddaf68e6895bf7cf25d9d3f2f264e6c76441c53f8aca94c72084d1c1286bcc1939c6e00ee0b86fa3a"
+          "content": "17da3399d20ad9538d3affec1a7c7b855bc0fdb1141ccc529e879a04dfc4dc58d9ecf9eb52a271ee39d11fcaadaafc389a3dfbaa97b1d3415cd0172ed42e1189"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-replace-supers@7.29.7#node_modules/@babel/helper-replace-supers",
+      "bom-ref": "pkg:npm/@babel/helper-replace-supers@7.29.17#node_modules/@babel/helper-replace-supers",
       "name": "@babel/helper-replace-supers",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-replace-supers@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-replace-supers@7.29.17",
       "licenses": [
         {
           "license": {
@@ -592,16 +592,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "6ad7c65d649e0a21780e729921f9897d04644b0f5bf6034d5d1d64a8a8db846e2919808e9e4a7c39c4c1f04dcd5e306ef0da617929ce78d2b3f0a4fb50d15399"
+          "content": "c859966bfdc4f359821bd687be481f82712770433b42ba58c25e476b018dd596c9d27ed481e81b715619441f9826b691540c61b2b82a5505e38e7a2376e99c4b"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-skip-transparent-expression-wrappers@7.29.13#node_modules/@babel/helper-skip-transparent-expression-wrappers",
+      "bom-ref": "pkg:npm/@babel/helper-skip-transparent-expression-wrappers@7.29.17#node_modules/@babel/helper-skip-transparent-expression-wrappers",
       "name": "@babel/helper-skip-transparent-expression-wrappers",
-      "version": "7.29.13",
-      "purl": "pkg:npm/@babel/helper-skip-transparent-expression-wrappers@7.29.13",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-skip-transparent-expression-wrappers@7.29.17",
       "licenses": [
         {
           "license": {
@@ -612,16 +612,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "01b9b8aca207d2d9826b224bc1ca1e3a4773a585298536cee767c78721011e7ed2d11fa78b87a934b23ff27ab52f40cdd81974bb9aa68169b63a0ff3e1f05bf9"
+          "content": "42ed3cd193706fa643a335df8e35af3d3cbee9d4d66a74209811dbff0222be5df2799bef136ed458111d9f977a53558e89d7b7921fbf07eed79b4b6f23ff9882"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-string-parser@7.29.14#node_modules/@babel/helper-string-parser",
+      "bom-ref": "pkg:npm/@babel/helper-string-parser@7.29.20#node_modules/@babel/helper-string-parser",
       "name": "@babel/helper-string-parser",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/helper-string-parser@7.29.14",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/helper-string-parser@7.29.20",
       "licenses": [
         {
           "license": {
@@ -632,16 +632,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "097bca305bccf348a123b568c7d8dbfa44239f28c449034f33ebc1ed4d19cfa4d6b9903e67f14bd103cc1f7d34877dea26d231f9111e0615ea58e3d6e3c4dc01"
+          "content": "b0f450a9e28d3d93e4b43ec38469b2b55c87d00cb649200cc30e5d6f5f0495a1d262379000953ab03b5e05048d44af6527238c3d17950f9033b050c0136be17b"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-validator-identifier@7.29.7#node_modules/@babel/helper-validator-identifier",
+      "bom-ref": "pkg:npm/@babel/helper-validator-identifier@7.29.20#node_modules/@babel/helper-validator-identifier",
       "name": "@babel/helper-validator-identifier",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-validator-identifier@7.29.7",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/helper-validator-identifier@7.29.20",
       "licenses": [
         {
           "license": {
@@ -652,16 +652,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a9e8711a4463e7987f7dff0431a27e71887268a947231a980e7ebcdb0403ed1369f54ba3390b07a20dae4b4af6bf3af8a56fac5dff7435e79aca370d697ddf16"
+          "content": "9359297bf9fe97ca505b7a60c6345941b9deb1f9350d2429555ee943df1511ed04b4ae0b0fbf5c160e7beb3e9ea7303fe56b0abf91a6f3ae930f6b641f6fa4bc"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-validator-option@7.29.7#node_modules/@babel/helper-validator-option",
+      "bom-ref": "pkg:npm/@babel/helper-validator-option@7.29.17#node_modules/@babel/helper-validator-option",
       "name": "@babel/helper-validator-option",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/helper-validator-option@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/helper-validator-option@7.29.17",
       "licenses": [
         {
           "license": {
@@ -672,16 +672,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "37d644aeb0fec96e607820ed06a9cea31991f3eb4d2a21aec4a943a6e2717ecaa96b674571ec5ace218013faa81cb8830eb79534cba9c46992a0d972bec03783"
+          "content": "3ebf9b8df6dde136156b1d7a2b21d5c849539e27799db590590bc0fdd3e5112a0a559f01e1e4c0521a2aba0fe6b43f6158012021020ecaf8d404c23d1e376b1b"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/helper-wrap-function@7.29.14#node_modules/@babel/helper-wrap-function",
+      "bom-ref": "pkg:npm/@babel/helper-wrap-function@7.29.18#node_modules/@babel/helper-wrap-function",
       "name": "@babel/helper-wrap-function",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/helper-wrap-function@7.29.14",
+      "version": "7.29.18",
+      "purl": "pkg:npm/@babel/helper-wrap-function@7.29.18",
       "licenses": [
         {
           "license": {
@@ -692,7 +692,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "b0109010be43f4c60e23946f5a962d5c905e14bb86188e34854ef05b85ad0efb926468b4cc357e727f32f6c2560f9acaa6365db1d7b4fa826788b6d4daf75f22"
+          "content": "af0e763335b6848f9c5bc5d35d9b6d4dc89b5f3bc4845a6ca63c512c0f1a16904da486e8034283177d6e0eb4012b2e5ef29d3ce6871df6e04474d1486daf5a9b"
         }
       ]
     },
@@ -718,10 +718,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/parser@7.29.14#node_modules/@babel/parser",
+      "bom-ref": "pkg:npm/@babel/parser@7.29.21#node_modules/@babel/parser",
       "name": "@babel/parser",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/parser@7.29.14",
+      "version": "7.29.21",
+      "purl": "pkg:npm/@babel/parser@7.29.21",
       "licenses": [
         {
           "license": {
@@ -732,16 +732,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "54bdb6d2f5eec8edb3deb34843063b7ed8fd530a6a3adfb7dec1feb015a439e91bb1247683b1043273b1db8665087d31380dc333fdf74a27d51466e7243f2bff"
+          "content": "3c10f8b75cffcb2b619932b1a5fa8c073a082eb8bde867d688693fa01f4de83f5d45d5fef0c460bfb496b92d89286320ab33eff0e9824634277716b4cbd926ed"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-proposal-decorators@7.29.7#node_modules/@babel/plugin-proposal-decorators",
+      "bom-ref": "pkg:npm/@babel/plugin-proposal-decorators@7.29.17#node_modules/@babel/plugin-proposal-decorators",
       "name": "@babel/plugin-proposal-decorators",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-proposal-decorators@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-proposal-decorators@7.29.17",
       "licenses": [
         {
           "license": {
@@ -752,16 +752,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "12d5341e2dc6beb4ea0f9eb12a666f57fb825cad996f054d3cd2c0aae548b5c019a548645f05a5a371668f47362f18127f623c20350b7807a9c0d3f539e7cb5e"
+          "content": "463d5c7f843600e2f8846d43de0813517ba25ef4855ccd724c4c5275392471e38b6bf09e2d42f873d77b80950facd95d6a17cdfcbc751e8b7b91d88520230994"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-proposal-export-default-from@7.29.7#node_modules/@babel/plugin-proposal-export-default-from",
+      "bom-ref": "pkg:npm/@babel/plugin-proposal-export-default-from@7.29.17#node_modules/@babel/plugin-proposal-export-default-from",
       "name": "@babel/plugin-proposal-export-default-from",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-proposal-export-default-from@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-proposal-export-default-from@7.29.17",
       "licenses": [
         {
           "license": {
@@ -772,16 +772,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a7e1b904d5c3732ddb397a65858e07c9b4351b11f78b64e9a66766ff77a9c91bb656024966e52567ad4ca914e0e7cd90ed92c174fedf78f62fb2e99212433171"
+          "content": "e3735f48f74342f3a454a36d6a43f31784eac2d78ac65141ee4292be6882cc6cbfa23378d1c17a86669f9bbf732aba7813f8835a8fab9db44cd4f1c2e8d70ff5"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-syntax-decorators@7.29.7#node_modules/@babel/plugin-syntax-decorators",
+      "bom-ref": "pkg:npm/@babel/plugin-syntax-decorators@7.29.17#node_modules/@babel/plugin-syntax-decorators",
       "name": "@babel/plugin-syntax-decorators",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-syntax-decorators@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-syntax-decorators@7.29.17",
       "licenses": [
         {
           "license": {
@@ -792,7 +792,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "f4c4d32db177f57eaca8cf7624f12ca08efefb6ea18d9bf3931299cbae1a32158b1f698f909fd0dc057840b9a5b37475e05a52a643b04107d487deb6246431c6"
+          "content": "9f62ec88b041133b352aab81d501d8df3d4f6dd6153c6376ad370d1074f0395714fd28e4c38df6e722fc5fa8af0962159e4767b852b498245d27be1a740e01e4"
         }
       ]
     },
@@ -818,10 +818,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-syntax-export-default-from@7.29.7#node_modules/@babel/plugin-syntax-export-default-from",
+      "bom-ref": "pkg:npm/@babel/plugin-syntax-export-default-from@7.29.17#node_modules/@babel/plugin-syntax-export-default-from",
       "name": "@babel/plugin-syntax-export-default-from",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-syntax-export-default-from@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-syntax-export-default-from@7.29.17",
       "licenses": [
         {
           "license": {
@@ -832,16 +832,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "7e86a0d01077ed13a175e217f4ef06d235fb870d147a425cd3870732b60b3a7ac4aec9c12aa2461c9f1e0d1a68085641bc43cfca09a6b70e2ac94f7ba9ae283b"
+          "content": "5b8f5ee0891e362b929e23f0713e6a6f61caf10aa60bed033a7044686ce01005d0e12c218967f701fc912047dae36919d0264e37b4a2c106d4c2e5b6b91b663b"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-syntax-flow@7.29.7#node_modules/@babel/plugin-syntax-flow",
+      "bom-ref": "pkg:npm/@babel/plugin-syntax-flow@7.29.17#node_modules/@babel/plugin-syntax-flow",
       "name": "@babel/plugin-syntax-flow",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-syntax-flow@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-syntax-flow@7.29.17",
       "licenses": [
         {
           "license": {
@@ -852,16 +852,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "6a3317e903dcca89a8b6ac29ce19181b170ada2feeb34aecd50a3d42f5296be15c6b41539aaaf32ab72da0860b33170e8466657464ff0405644464d606247c81"
+          "content": "c77fa7819b9044c8a720ebeba7a9b967d0cf5a796b0bf287e765df86b6fa04cc6135f0ee5669194b824183a1f31a746fd7353769392e48d0c8dcd49e53431561"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-syntax-jsx@7.29.7#node_modules/@babel/plugin-syntax-jsx",
+      "bom-ref": "pkg:npm/@babel/plugin-syntax-jsx@7.29.17#node_modules/@babel/plugin-syntax-jsx",
       "name": "@babel/plugin-syntax-jsx",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-syntax-jsx@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-syntax-jsx@7.29.17",
       "licenses": [
         {
           "license": {
@@ -872,7 +872,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "4d2bbcfa61c2a0469a083119d08dfeea6bd30584783c2c50c1fdb3f7faf94dbcedbfa35a2d1dc1f6d8464d3c57d961ae18726a46201b28f7864c9e57597560e8"
+          "content": "1dfc1d2832d5360e8a8d16f6cf54129100b510fd1821842183cdefa6cf89caa388ad7f59a1585c4d8b7dc9e1644f2e54fe24915d1bd6e12e7db25ff479e8f954"
         }
       ]
     },
@@ -918,10 +918,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-syntax-typescript@7.29.7#node_modules/@babel/plugin-syntax-typescript",
+      "bom-ref": "pkg:npm/@babel/plugin-syntax-typescript@7.29.17#node_modules/@babel/plugin-syntax-typescript",
       "name": "@babel/plugin-syntax-typescript",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-syntax-typescript@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-syntax-typescript@7.29.17",
       "licenses": [
         {
           "license": {
@@ -932,16 +932,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "9e0afef364a1d31333db94cf0998be9c2da24f38df09d592d8e3574e9fcfb520870a0682341a5d32a82f27671c74b94295567bb22b08801f75e23fc915ef9164"
+          "content": "0b5bf88ca5949d5f5aa024db73b6129b129f94fce2d067ae87e99cef1b8b4a936246bde63b88b87a52fcbbdec88fd5ca8fd22acb66859dcd65d403162f80e16d"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-async-generator-functions@7.29.7#node_modules/@babel/plugin-transform-async-generator-functions",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-async-generator-functions@7.29.18#node_modules/@babel/plugin-transform-async-generator-functions",
       "name": "@babel/plugin-transform-async-generator-functions",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-async-generator-functions@7.29.7",
+      "version": "7.29.18",
+      "purl": "pkg:npm/@babel/plugin-transform-async-generator-functions@7.29.18",
       "licenses": [
         {
           "license": {
@@ -952,16 +952,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "77df205d9920b30be4ca884c040064866dc67978588fca6c59fc10d82ee0b5faca193ca441afe23888be2498703233e567a566d9737e0c27f712cd44a06e192c"
+          "content": "166204f384c7291fd2493439b09abe63286337824ea8910970f204148ae2816736a949e61ff3de0aa3719065866c3e999bd814c7b3af5525bbdc4d0ccf651848"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-async-to-generator@7.29.7#node_modules/@babel/plugin-transform-async-to-generator",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-async-to-generator@7.29.17#node_modules/@babel/plugin-transform-async-to-generator",
       "name": "@babel/plugin-transform-async-to-generator",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-async-to-generator@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-async-to-generator@7.29.17",
       "licenses": [
         {
           "license": {
@@ -972,16 +972,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a5c51bd924be44ca3d4d6541c0a188e5286da06ed1fb306c16608a0dae9f7bc73e84faf75c99598281398fa8bc5bb8038e1cafcbef39be661ec5a9ef5e1dddd7"
+          "content": "8233ad96ef8632cd9647dcce14dcd04dbc7921802d7211327e8941b183f4d62b85d05173e1bf4c7926f9729eccc15705a05b9abda3be11f8c1fb4a6006d7d2fe"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-block-scoping@7.29.13#node_modules/@babel/plugin-transform-block-scoping",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-block-scoping@7.29.20#node_modules/@babel/plugin-transform-block-scoping",
       "name": "@babel/plugin-transform-block-scoping",
-      "version": "7.29.13",
-      "purl": "pkg:npm/@babel/plugin-transform-block-scoping@7.29.13",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/plugin-transform-block-scoping@7.29.20",
       "licenses": [
         {
           "license": {
@@ -992,16 +992,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "abb7f9cd82ed0cba8ed75c9d40ad70d91a99d66e6499c0259a06657d7b2c2a0a95c8bf3e1e00ef597331bee133f13b897ead5436c63db01e800638ed42437ac0"
+          "content": "20410ac68b166fa85b0a8118e764a08bfc35757fa0e1dd9ce0f2cc29865e9c052513137b7e3d1bdff034d3866df835907b2f2a90ac3526692b29287f418ef4fd"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-class-properties@7.29.7#node_modules/@babel/plugin-transform-class-properties",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-class-properties@7.29.17#node_modules/@babel/plugin-transform-class-properties",
       "name": "@babel/plugin-transform-class-properties",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-class-properties@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-class-properties@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1012,16 +1012,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "1ad7298c5bda9cf7f33508b77938adb02aad4519a6ab3a72fc0fb28534751da668d4bcb7100f195f194fc87751f3f22e44c61cdc4e3074605ec01d902908c068"
+          "content": "6c03cf9dce9a1afdd0cd390a57decaa1d87672bba1c9caf407d6c5abc006b109bcd4fc82486fa57010a6751b58021be92b3fb19e8ed112cb1e717ae6ae4eaa6c"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-class-static-block@7.29.14#node_modules/@babel/plugin-transform-class-static-block",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-class-static-block@7.29.17#node_modules/@babel/plugin-transform-class-static-block",
       "name": "@babel/plugin-transform-class-static-block",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/plugin-transform-class-static-block@7.29.14",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-class-static-block@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1032,16 +1032,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "e2bafa58a4aef43ccc62971395b8c7c3a845464d06932b370f9e26a8d138b4ec98405393adfdd10619ed607eb679cfdf6ef80611501387972a1998ccd9873783"
+          "content": "079dc4cdbcce660796fb9204df0bff31631a3c896964dbb063591dd0f306055af69e63f910b59927cc32c200657d4c4b817f7bad9356ea3ea58de9d0519b4ad6"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-classes@7.29.11#node_modules/@babel/plugin-transform-classes",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-classes@7.29.20#node_modules/@babel/plugin-transform-classes",
       "name": "@babel/plugin-transform-classes",
-      "version": "7.29.11",
-      "purl": "pkg:npm/@babel/plugin-transform-classes@7.29.11",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/plugin-transform-classes@7.29.20",
       "licenses": [
         {
           "license": {
@@ -1052,16 +1052,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "7fc9130ccfe74efa4b79a7dbf932788dba05aff63705b0be43380fa4f1b348a26a58b9e3f4b5b458baafe17280d752d7e6cafe120bcb13a231dd8b0212eb2877"
+          "content": "481b072ac4a5dceefa332d4035cd3184d7925fc0f2dd6e5a85b0bc23bc97d6c86724bcf7254c050788af974b8117bf41bdc9cacdbddcd21e5d761224c792d7ad"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-destructuring@7.29.13#node_modules/@babel/plugin-transform-destructuring",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-destructuring@7.29.17#node_modules/@babel/plugin-transform-destructuring",
       "name": "@babel/plugin-transform-destructuring",
-      "version": "7.29.13",
-      "purl": "pkg:npm/@babel/plugin-transform-destructuring@7.29.13",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-destructuring@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1072,16 +1072,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "5f699e5c1dfd34e3cf9a6b21491273c9de74857f6e0b36ec70d4305428cb0adab7eb73d9209145c4921e64fa6001ec02e7bd2fa5d7862074dc96dc1dd1052526"
+          "content": "89e6e9b579fd7d16ad5d0fedd13b2b657965d963aa9e8184e0d9d89934ce209e6bb68e5440ecbf509e337f0864dfd0f0130975c1680b775235f371f64920770b"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-export-namespace-from@7.29.15#node_modules/@babel/plugin-transform-export-namespace-from",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-export-namespace-from@7.29.17#node_modules/@babel/plugin-transform-export-namespace-from",
       "name": "@babel/plugin-transform-export-namespace-from",
-      "version": "7.29.15",
-      "purl": "pkg:npm/@babel/plugin-transform-export-namespace-from@7.29.15",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-export-namespace-from@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1092,16 +1092,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "c14a3c7443dc0cdfe03b9fd9a0d2c370016a6c9fff89d06e329a6b7daecd019ebe6373d14a14cd2dc8272a70405babe710330788f0f00e2eb698cf74ab3ee671"
+          "content": "9558f5fa54623a6d910bd49538527c82c96de57589689a1f10576acc36a46c4c3a226b66b89a8f55c3e7270a1f3ead7aa34cd35da44a35dbd69a4232fc049b96"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-flow-strip-types@7.29.7#node_modules/@babel/plugin-transform-flow-strip-types",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-flow-strip-types@7.29.17#node_modules/@babel/plugin-transform-flow-strip-types",
       "name": "@babel/plugin-transform-flow-strip-types",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-flow-strip-types@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-flow-strip-types@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1112,16 +1112,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "c111de5235230999cc1e688ee5b4608c52dca0487b2724dd072396d756a187035ae15d1b99e184688bede75caad33429db2588a6a7f15d73f250fe8614964739"
+          "content": "3c796248e879c91d893773d3d6d447f0beb377535abaa85738af3add60851268f352986820c1ba851fcc0aea224de0c5363f19ceeed513044e5573b1b9a80ba4"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-for-of@7.29.13#node_modules/@babel/plugin-transform-for-of",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-for-of@7.29.17#node_modules/@babel/plugin-transform-for-of",
       "name": "@babel/plugin-transform-for-of",
-      "version": "7.29.13",
-      "purl": "pkg:npm/@babel/plugin-transform-for-of@7.29.13",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-for-of@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1132,16 +1132,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "7458e2230fb1058a602e160373540540e666317e38b1ed180a65d48cfb26f524048fd1da089023bd59caebfc8af621381352da294e5f20029524f65609b2b05f"
+          "content": "6e25fffe8c3932f36d6034f39ab9ff08192f09a823dec042b586ef9f3e080f5a633a1f63707fccfa3d84c4d8a3207d26f20311ac8f8965454b2c0f141c48f689"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-logical-assignment-operators@7.29.7#node_modules/@babel/plugin-transform-logical-assignment-operators",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-logical-assignment-operators@7.29.17#node_modules/@babel/plugin-transform-logical-assignment-operators",
       "name": "@babel/plugin-transform-logical-assignment-operators",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-logical-assignment-operators@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-logical-assignment-operators@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1152,16 +1152,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "0341fdd6187a5bc305464a794ea26632bdfd8f3183d40d44d58b22bf63b4e927db8646a99be5f2233c5608487992ac0e675ffc419d1d63749e43b5c1a9f25de5"
+          "content": "5cd544fa4c29b2a864ca18aa4384c886e043e73d6c0e9a748bd025670a1e4c94231203a33bf16c3596b0950df93a17b1ddc2f0346a20f53efa6bca5a81d17902"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-modules-commonjs@7.29.14#node_modules/@babel/plugin-transform-modules-commonjs",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-modules-commonjs@7.29.17#node_modules/@babel/plugin-transform-modules-commonjs",
       "name": "@babel/plugin-transform-modules-commonjs",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/plugin-transform-modules-commonjs@7.29.14",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-modules-commonjs@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1172,16 +1172,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "99bbf6cb2e5da8fe9edc36eeb02c7ee40ca95e415bc890ff2611b8fd7840f812000cec39a3b5be5f47b04a9fe1df0ee044bde8479ca7cb6fcaf258e2c9d8f8b8"
+          "content": "a66f18fde8b404d2a7403960071b7519d87a9c3fae956074c68a000038224fc4d35d73f10f353ddc5d8eada11f7a2dacd97d1416f144c5ce0083d039184e1759"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-named-capturing-groups-regex@7.29.7#node_modules/@babel/plugin-transform-named-capturing-groups-regex",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-named-capturing-groups-regex@7.29.17#node_modules/@babel/plugin-transform-named-capturing-groups-regex",
       "name": "@babel/plugin-transform-named-capturing-groups-regex",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-named-capturing-groups-regex@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-named-capturing-groups-regex@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1192,16 +1192,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "bee1682f0af8aa7bf6c5b675e9241deae3dc1f914dacb1e193f273a3efb45c915c683b2be208c9560ea3dfdf28307882fbcde4fc6881cef8b01792812643d4b5"
+          "content": "4de2cc69d649c14c7d0d7113814b0634d449d2d89104bc8211db89c60ab3d1eb9ecf7730e4e857a7da280a791f39234c6799334978495cfa7a6fab364f3fab9d"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-nullish-coalescing-operator@7.29.7#node_modules/@babel/plugin-transform-nullish-coalescing-operator",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-nullish-coalescing-operator@7.29.17#node_modules/@babel/plugin-transform-nullish-coalescing-operator",
       "name": "@babel/plugin-transform-nullish-coalescing-operator",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-nullish-coalescing-operator@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-nullish-coalescing-operator@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1212,16 +1212,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "89d9a9d5d15a7a43fd19b70cbc6db82afc3605f8456631e73490a45785ae218e0fb24273c08ddfd4de4e7606247b7f13eeb7ed3ba111ba51519f6705799c1192"
+          "content": "845532e94c4caa16894926922a504e3eb7a2596410574fd6d379d2dd64aa7b5e0bc0ba5b79972f17f1d3482df636377ad496c94bd9c69da746a9007ba8f78855"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-object-rest-spread@7.29.7#node_modules/@babel/plugin-transform-object-rest-spread",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-object-rest-spread@7.29.17#node_modules/@babel/plugin-transform-object-rest-spread",
       "name": "@babel/plugin-transform-object-rest-spread",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-object-rest-spread@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-object-rest-spread@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1232,16 +1232,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "2ddf7c8e7e1cd2c994cb02f9ee6ed282c1eadcea5384e6ba2ea64989fdc6ea360ea2f3e57a816156b049d567a0440a52141db0bb8f917a5023f400bd1b4f19e0"
+          "content": "3e8e7ead1178eb54f8d00466414301b965be722aaf7b330ba297f89f6192e8047f30255890c07dea74949918ccc2c66253dc9649e7fb06ef698b77d74dee05fa"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-optional-catch-binding@7.29.7#node_modules/@babel/plugin-transform-optional-catch-binding",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-optional-catch-binding@7.29.17#node_modules/@babel/plugin-transform-optional-catch-binding",
       "name": "@babel/plugin-transform-optional-catch-binding",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-optional-catch-binding@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-optional-catch-binding@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1252,16 +1252,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "b0bb329ddc4ad95c17eb235439a90c6fb4a1e79dd94defef54cd5727ef59e5a5b5cadb1cf31388c26ca4d3934d8cdeb4be4739fcaaa84c7ea1078578d4b2619e"
+          "content": "eb6faca18889c26ec6a9b4ec7a3a36dc1000496de50bdc7cd2526aac43db0efe4ffc936ad03e8512dee67d090daebd07459046ecd395f3516db9274faeedf5ff"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-optional-chaining@7.29.7#node_modules/@babel/plugin-transform-optional-chaining",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-optional-chaining@7.29.17#node_modules/@babel/plugin-transform-optional-chaining",
       "name": "@babel/plugin-transform-optional-chaining",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-optional-chaining@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-optional-chaining@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1272,16 +1272,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "e86335761bcade034e0e45dc11c30238b10308b4a867fb016eba36031f07511c9ab10e0db216a0422c64445761e67888e84e20980fe3608ff8693eeb468b3765"
+          "content": "458d1f7a7a24a73978185d735dd59dd5cee03ef2279db210061f521a5a77549adc6d9d766515e28e530cb5e853a45b0fba6fe6fbb4fd8fa66320130df5bd4a85"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-parameters@7.29.7#node_modules/@babel/plugin-transform-parameters",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-parameters@7.29.20#node_modules/@babel/plugin-transform-parameters",
       "name": "@babel/plugin-transform-parameters",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-parameters@7.29.7",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/plugin-transform-parameters@7.29.20",
       "licenses": [
         {
           "license": {
@@ -1292,16 +1292,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "643381a95fea2d8248d18125afc0dc10d132011b0541e112a965c7ea0665821617b8f3e3bf07ae0e13f8572122e019540652d1159563c68643323c612d6efaea"
+          "content": "5ebab11fb36d6c2822b8334de3b50ea1a4eedf5cec6c34ec28221b6593ea5b52021dedcc4f3e8c2714933371c15c4a0ce4a7e461af99044988005802917708d5"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-private-methods@7.29.7#node_modules/@babel/plugin-transform-private-methods",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-private-methods@7.29.17#node_modules/@babel/plugin-transform-private-methods",
       "name": "@babel/plugin-transform-private-methods",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-private-methods@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-private-methods@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1312,16 +1312,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "ffa473e032b51130c433f6d61ec3c771a11eed9693d44a925e3b523ff2f40e28ce62e69486246238a730a59f0fef3478c571077362137620a0066f53a72bfdba"
+          "content": "a6f0dfff824f1c723ea827ff027dcf369a9680f8b99eb313261175550e93c1e84d4b1f145002d891e54fa16de65527568bcf2ea7e3b0282acfdcfd4465763438"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-private-property-in-object@7.29.7#node_modules/@babel/plugin-transform-private-property-in-object",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-private-property-in-object@7.29.17#node_modules/@babel/plugin-transform-private-property-in-object",
       "name": "@babel/plugin-transform-private-property-in-object",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-private-property-in-object@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-private-property-in-object@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1332,16 +1332,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "f81368d3a767af374d36a0a6d57e9851a56fd032a4f10f8961ca197ce90b85858d097ce5c13491abccc659ac93d5cb2372935757d0904c14516e64cb65a73970"
+          "content": "68bf8994b23e163807a4c55de8d20c3c72817c473003badf0f9de49d221455ce117ea4c0aebfd6c8677b005106b9ec3f56024f259653860c43ab2d0728599247"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-react-display-name@7.29.7#node_modules/@babel/plugin-transform-react-display-name",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-react-display-name@7.29.17#node_modules/@babel/plugin-transform-react-display-name",
       "name": "@babel/plugin-transform-react-display-name",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-react-display-name@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-react-display-name@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1352,16 +1352,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "fb5c1d0cc18d6f850f798dd0e0be722e261ee935cf5ee6ece0d8eb811170d7784f44b25f10cc3643939791e7bafc87dda9e3c8796e098f07b768187b49d2b3e1"
+          "content": "988840fa17e52a6abbdf2741569373dd77bcfb0efaeb92c39603869ff29687bacaa26dca54d9308ecd22864de6346e9e1f377313657e1f9d4beb21e3bfb846a4"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-react-jsx@7.29.7#node_modules/@babel/plugin-transform-react-jsx",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-react-jsx@7.29.17#node_modules/@babel/plugin-transform-react-jsx",
       "name": "@babel/plugin-transform-react-jsx",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-react-jsx@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-react-jsx@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1372,16 +1372,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "5ac66e94b5415075d58f671470f571e94136d53a5a941e9b1db48512b293d086fef9ac76e238d77bbdc5aa55af7729453a38ae3c7622e9509c81169dd48b4df8"
+          "content": "6751e40dccd454a23594f5833dc9c76d261ec8182c964cbc5a1fe862aa4b1d21552ad100474176ebf16b17251fcc8471570f262725378143e81a1245de0adea2"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-react-jsx-development@7.29.7#node_modules/@babel/plugin-transform-react-jsx-development",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-react-jsx-development@7.29.17#node_modules/@babel/plugin-transform-react-jsx-development",
       "name": "@babel/plugin-transform-react-jsx-development",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-react-jsx-development@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-react-jsx-development@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1392,16 +1392,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "5dfcb7515305d38fb2a6715b921bdfaad9afc1f7bddaac1075b1995689e113eeafdf91b39687e63a7035b33699ab36fdc585abd279757b910c9b38b40cd38dd6"
+          "content": "1105acc3ff1613e5eeab71f2bf7c61750a1fce043affe849074bea05ca994f2e8df9791aefe54fee0e7d795638917ada8859b0bea6acd6dae16cfc6dcafbf8b0"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-react-pure-annotations@7.29.7#node_modules/@babel/plugin-transform-react-pure-annotations",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-react-pure-annotations@7.29.17#node_modules/@babel/plugin-transform-react-pure-annotations",
       "name": "@babel/plugin-transform-react-pure-annotations",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-react-pure-annotations@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-react-pure-annotations@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1412,16 +1412,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "1f913e1c1803a6be90e6df808f5d6d2fb5e422e8b58e16c8a00ad5427aa3817a39ff763190ded9101716178450941d13e2baf12506d74ba922155e81ed74ea50"
+          "content": "3f526bf8bef339402e9addd2bcd38a3bfc6b530455fb2b42c76ea7dd8b5b0d7220b5b039e882dffd5749fed37c73f002cecfd482de7e7c3a57aaf9e2114c9848"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-runtime@7.29.7#node_modules/@babel/plugin-transform-runtime",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-runtime@7.29.20#node_modules/@babel/plugin-transform-runtime",
       "name": "@babel/plugin-transform-runtime",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-runtime@7.29.7",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/plugin-transform-runtime@7.29.20",
       "licenses": [
         {
           "license": {
@@ -1432,7 +1432,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "c6602c71d13f02ca915bbbeeb5b3cda149aefe71794ab2ca3ecedaa098048e8df994b280fc17348b6accbff86bd7e634a356d00a256d8ad877bb6bdd8112f7f5"
+          "content": "7db774e2ddabcfb42fb5b40dcdad88949277200306047105139bac19c6a3c150a3921c8ce9aa2e8bfa195c4ed059818dd2068665eff32115276011fb1d99a4fa"
         }
       ]
     },
@@ -1458,10 +1458,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-typescript@7.29.9#node_modules/@babel/plugin-transform-typescript",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-typescript@7.29.20#node_modules/@babel/plugin-transform-typescript",
       "name": "@babel/plugin-transform-typescript",
-      "version": "7.29.9",
-      "purl": "pkg:npm/@babel/plugin-transform-typescript@7.29.9",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/plugin-transform-typescript@7.29.20",
       "licenses": [
         {
           "license": {
@@ -1472,16 +1472,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "145c08c3353eed208ebb1c55e18b49aa5e93f7df356554e6f851cee46855b11a824ddcb45b0ac4661de5e36011a57aee2540c63a9b5d76e1d6e99afba4d3cb36"
+          "content": "193903e1284740d1b0bb07bf2a48f34a73a5b59b24c3bed4b8b8634c1dd5668c9fe305ae1c6ab0d8e37d1111b73fa1aea3fefc681a18c4c799367b5c7c81a8e2"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/plugin-transform-unicode-regex@7.29.7#node_modules/@babel/plugin-transform-unicode-regex",
+      "bom-ref": "pkg:npm/@babel/plugin-transform-unicode-regex@7.29.17#node_modules/@babel/plugin-transform-unicode-regex",
       "name": "@babel/plugin-transform-unicode-regex",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/plugin-transform-unicode-regex@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/plugin-transform-unicode-regex@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1492,16 +1492,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "ec3ff1ff6dff77fdd5a99d1003e2c66d93251b0663ced0728125965ac7d33e8435a10e90d4fe8caf7774924e365da6f2515c3e7e16b72ea751b05a9e2aabc2c8"
+          "content": "6e5bcda4b66e3b8aa68fda0c6a4c3f7c38624f11540e6811de4774ef244f20f0d747571605474c798b3c6a6800a795b85145a0a79b09d1338377bd5635b02e1d"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/preset-typescript@7.29.7#node_modules/@babel/preset-typescript",
+      "bom-ref": "pkg:npm/@babel/preset-typescript@7.29.17#node_modules/@babel/preset-typescript",
       "name": "@babel/preset-typescript",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/preset-typescript@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/preset-typescript@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1512,7 +1512,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "fc5a22f2f298d8455b79dff5799c74809104c07008c6882bc9223bad42dc448be16736efa04fdbe6a1b91a173458a00528e1c0f520f5c7b46c16539876eb4889"
+          "content": "af2dc3e9b893e585f8d4deb9cc066c8640e9b8263efb7e2e7b255c7939ea0cbff1f17b7d6f232c6c34a4060a539634b91d2b05c784d999b4cbabcc7008dd5307"
         }
       ]
     },
@@ -1538,10 +1538,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/template@7.29.7#node_modules/@babel/template",
+      "bom-ref": "pkg:npm/@babel/template@7.29.17#node_modules/@babel/template",
       "name": "@babel/template",
-      "version": "7.29.7",
-      "purl": "pkg:npm/@babel/template@7.29.7",
+      "version": "7.29.17",
+      "purl": "pkg:npm/@babel/template@7.29.17",
       "licenses": [
         {
           "license": {
@@ -1552,16 +1552,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a6eabe19fdf9a08db815e375d4b92851016abfdbb035e5a9c57662fc98b7ad1228280cca9f145a67e1a48f4bca4bd6428931127e783537d2f23b25efa3e9be1a"
+          "content": "0f89ce2ca3b3201c27eff67bf21dd43c4c3314e6e63d54ee90127dfbadc18a380c55e2e3ea643bec525be98099e10068e958c093fca3e109e92aeb13701cbabc"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/traverse@7.29.14#node_modules/@babel/traverse",
+      "bom-ref": "pkg:npm/@babel/traverse@7.29.20#node_modules/@babel/traverse",
       "name": "@babel/traverse",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/traverse@7.29.14",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/traverse@7.29.20",
       "licenses": [
         {
           "license": {
@@ -1572,7 +1572,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "44075026b0609881f5156bcdd17fb58680f1cccce53f872fff5662e1d9f8b46d47d1c4dbfabc3b0b3531409869d5fe0035df23e6f1f77f2f010161469010c4b0"
+          "content": "c89581527f4ac2d326457c3201dd1f4a7b4a73191ed4cadee733f9f089a0d370e9667a75473ff0e0e1409f4cbfec9cf711a6a89c1f043707baf14455f1df1186"
         }
       ]
     },
@@ -1618,10 +1618,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@babel/types@7.29.14#node_modules/@babel/types",
+      "bom-ref": "pkg:npm/@babel/types@7.29.20#node_modules/@babel/types",
       "name": "@babel/types",
-      "version": "7.29.14",
-      "purl": "pkg:npm/@babel/types@7.29.14",
+      "version": "7.29.20",
+      "purl": "pkg:npm/@babel/types@7.29.20",
       "licenses": [
         {
           "license": {
@@ -1632,7 +1632,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "52323f74a9b02704fda4eb33262b6ad86e8439b64f9ec6547dd0abf76cf64e51771192bd27711d7ce294ac2cc797ac05b616f3c21ce5d52a1cfd4230c518aaeb"
+          "content": "05affa94e7f7a303d465d3192f67b6f0cf1544227d3130bc2a78b4b087530277a286fa7e7eb3d122e54304c92d9a9c765a993be191fb39843e499abe28de7c2a"
         }
       ]
     },
@@ -2205,10 +2205,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/cli@58.1.21#node_modules/@expo/cli",
+      "bom-ref": "pkg:npm/@expo/cli@58.1.27#node_modules/@expo/cli",
       "name": "@expo/cli",
-      "version": "58.1.21",
-      "purl": "pkg:npm/@expo/cli@58.1.21",
+      "version": "58.1.27",
+      "purl": "pkg:npm/@expo/cli@58.1.27",
       "licenses": [
         {
           "license": {
@@ -2219,16 +2219,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "13edbb150d58dba7d56f4a75c151c11646dee6842e6d45cbc05fdabb9572f0e0aa0d6ae66de90141a991238981858d79161650c409322b47ba85770414a5413b"
+          "content": "b68780fcdc540380685801cd63cf83b21392c6630d1c4329094a80ddcd532d8c2606a81e37900a9c24b3211491b21a9f00e43e16b0a008527847e26ad56ae678"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@react-native/js-polyfills@0.88.1#node_modules/@expo/cli/node_modules/@react-native/js-polyfills",
-      "name": "@react-native/js-polyfills",
-      "version": "0.88.1",
-      "purl": "pkg:npm/@react-native/js-polyfills@0.88.1",
+      "bom-ref": "pkg:npm/@react-native/asset-utils@0.88.2#node_modules/@expo/cli/node_modules/@react-native/asset-utils",
+      "name": "@react-native/asset-utils",
+      "version": "0.88.2",
+      "purl": "pkg:npm/@react-native/asset-utils@0.88.2",
       "licenses": [
         {
           "license": {
@@ -2239,7 +2239,127 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "07ad8eeb354c616ee42bc77122e0b0a5d279458708bc44fa22d49c9b4b1fb1389b26cfa5952d24ad455200e1e71149f795b14c7f0fa8fac35d59110e01ce857d"
+          "content": "a600b1013805b39ad1edfeb5665bb01085b8583737a87f47945a98f4dc413b4d928283bda5f84c1bf4660eedd39552e9aec7d718b6f9852b5b7765449e70110a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@react-native/debugger-frontend@0.88.2#node_modules/@expo/cli/node_modules/@react-native/debugger-frontend",
+      "name": "@react-native/debugger-frontend",
+      "version": "0.88.2",
+      "purl": "pkg:npm/@react-native/debugger-frontend@0.88.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "af9caba3671ab24b541bbbc16b3081ac423c31d0c94d17c43b847e070d47cac2e07463a1f5bab96a38512bb5611c176d684609cd9a5a87a22bbf95001b242bf6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@react-native/debugger-shell@0.88.2#node_modules/@expo/cli/node_modules/@react-native/debugger-shell",
+      "name": "@react-native/debugger-shell",
+      "version": "0.88.2",
+      "purl": "pkg:npm/@react-native/debugger-shell@0.88.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "935077465647934a905105e10874a3e1b8651854516c2f15e82ac0942ee1d5d239106690c7091148d953c09d1caaf4417264955b6a4bf76a2b99a69e42cf640d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@react-native/dev-middleware@0.88.2#node_modules/@expo/cli/node_modules/@react-native/dev-middleware",
+      "name": "@react-native/dev-middleware",
+      "version": "0.88.2",
+      "purl": "pkg:npm/@react-native/dev-middleware@0.88.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fc1df6fc6a89530dd51a6b25481d161d8b8d31b731d38b24fc565bdf28e4ab323fc814a29003f91498c1168a9f518f1962baa5b5d4fb805b6670dc1ababc76ef"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ws@7.5.16#node_modules/@expo/cli/node_modules/@react-native/dev-middleware/node_modules/ws",
+      "name": "ws",
+      "version": "7.5.16",
+      "purl": "pkg:npm/ws@7.5.16",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f026d74ed41262b020f139ee48543a64344dfe135de61833148681e4cfaa8a7b5490c41d0c9674b5f28550fec9e19329bf840a852a21cebf8326fc4e271ef93d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/debug@4.4.3#node_modules/@expo/cli/node_modules/debug",
+      "name": "debug",
+      "version": "4.4.3",
+      "purl": "pkg:npm/debug@4.4.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "446c305a7c10be455f6af295b76d8518bc3ec5849dcc04709b4aeee83853540dee994e6165cdbc57790ee2cb6062bcab4e52e9baf808f468a28e5b408cd6dca8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/ms@2.1.3#node_modules/@expo/cli/node_modules/ms",
+      "name": "ms",
+      "version": "2.1.3",
+      "purl": "pkg:npm/ms@2.1.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e85973b9b4cb646dc9d9afcd542025784863ceae68c601f268253dc985ef70bb2fa1568726afece715c8ebf5d73fab73ed1f7100eb479d23bfb57b45dd645394"
         }
       ]
     },
@@ -2265,10 +2385,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/config@58.0.12#node_modules/@expo/config",
+      "bom-ref": "pkg:npm/@expo/config@58.0.14#node_modules/@expo/config",
       "name": "@expo/config",
-      "version": "58.0.12",
-      "purl": "pkg:npm/@expo/config@58.0.12",
+      "version": "58.0.14",
+      "purl": "pkg:npm/@expo/config@58.0.14",
       "licenses": [
         {
           "license": {
@@ -2279,16 +2399,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "0a1ff809bf30a26598a58d732380441184f5ac6b8ab62f0ef1a4b3c8033bf71353551c7a9cfc3687d8fdd4a9eaf793921f7c2d8eb72d859c15619de9a388a036"
+          "content": "a1b1c9b05100b4fed8ad87a31b943e628187ca62ee506506a8c8ad8d5b5884f1d507e2f897dfaa63109a1df9bb65f5c4058f8113838b0c4214ea9592c1821326"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/config-plugins@58.0.13#node_modules/@expo/config-plugins",
+      "bom-ref": "pkg:npm/@expo/config-plugins@58.0.15#node_modules/@expo/config-plugins",
       "name": "@expo/config-plugins",
-      "version": "58.0.13",
-      "purl": "pkg:npm/@expo/config-plugins@58.0.13",
+      "version": "58.0.15",
+      "purl": "pkg:npm/@expo/config-plugins@58.0.15",
       "licenses": [
         {
           "license": {
@@ -2299,7 +2419,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "55b92dd2fa4827dcfea0216bdac8a6b5fba23f1769228bc38189f37a70bdcfb8d7d2b968f274cb190932faaf9225da2f21bcb298600ee39511d18ab02e06ef2b"
+          "content": "95ad05f44031b1ec3f26cb01558a99cabc9890134797b578d0d0653ab2fca0a1554cde8a9c5e6f95c638e9183d8d9c975a4f9f738db7848d7124537d9d9a4ac2"
         }
       ]
     },
@@ -2525,10 +2645,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/fingerprint@0.21.10#node_modules/@expo/fingerprint",
+      "bom-ref": "pkg:npm/@expo/fingerprint@0.22.0#node_modules/@expo/fingerprint",
       "name": "@expo/fingerprint",
-      "version": "0.21.10",
-      "purl": "pkg:npm/@expo/fingerprint@0.21.10",
+      "version": "0.22.0",
+      "purl": "pkg:npm/@expo/fingerprint@0.22.0",
       "licenses": [
         {
           "license": {
@@ -2539,7 +2659,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "bbbdeb5831ce6228ced704fad2e2a3b6ea0604ab14f7f3054a1ed6104eb72b68c9d0c2fc7b271409717d1662dfdc4573cc88d820fbba36cd382d1ec554687a98"
+          "content": "d5eccfb85deb8c2a0a3b40000dfc7e89adbad14671287b8b32df81f90f9ab2603f856fdd73050db78803316205501ea62a6591614c01b5571a7eb1596603976f"
         }
       ]
     },
@@ -2605,10 +2725,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/inline-modules@0.2.10#node_modules/@expo/inline-modules",
+      "bom-ref": "pkg:npm/@expo/inline-modules@0.2.12#node_modules/@expo/inline-modules",
       "name": "@expo/inline-modules",
-      "version": "0.2.10",
-      "purl": "pkg:npm/@expo/inline-modules@0.2.10",
+      "version": "0.2.12",
+      "purl": "pkg:npm/@expo/inline-modules@0.2.12",
       "licenses": [
         {
           "license": {
@@ -2619,7 +2739,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "585aa194ead451cd15671ad43eae57df6f1a3f67bf7102af2495e1c0dc4d8fd7ea592f621560b513d5511c784922a76efaacb6614decd8e043972233f57ff968"
+          "content": "e028161f2df54ec7be69ab0b2ee29eeb9c28591ca58c328f1d79f83fd91ab8b1ea6dcc89099256401938b4b34ef5a264f5a86b188d566ad3e109c2fec7bc42b8"
         }
       ]
     },
@@ -2645,10 +2765,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/local-build-cache-provider@58.0.12#node_modules/@expo/local-build-cache-provider",
+      "bom-ref": "pkg:npm/@expo/local-build-cache-provider@58.0.14#node_modules/@expo/local-build-cache-provider",
       "name": "@expo/local-build-cache-provider",
-      "version": "58.0.12",
-      "purl": "pkg:npm/@expo/local-build-cache-provider@58.0.12",
+      "version": "58.0.14",
+      "purl": "pkg:npm/@expo/local-build-cache-provider@58.0.14",
       "licenses": [
         {
           "license": {
@@ -2659,16 +2779,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "d9fa73e00f9c7fb6326de571ea573f92e954a4c2cebf43ab96175cbcea4c0901bff56a79201399520ca448df3ac2653964625ee097832784a8ab91f785fbf323"
+          "content": "6e5ade7bad217f5074316ee936d381b8a568cc93f4e437720fcb27cd50b815bc588f51ba5cc19ac86844a18abf2b388ae6dec4751d8a3bc76dbc2383f8f197f0"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/log-box@58.0.15#node_modules/@expo/log-box",
+      "bom-ref": "pkg:npm/@expo/log-box@58.0.16#node_modules/@expo/log-box",
       "name": "@expo/log-box",
-      "version": "58.0.15",
-      "purl": "pkg:npm/@expo/log-box@58.0.15",
+      "version": "58.0.16",
+      "purl": "pkg:npm/@expo/log-box@58.0.16",
       "licenses": [
         {
           "license": {
@@ -2679,7 +2799,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "201a5a25c4dd2654aa9a212dc88f570e234f4915193697967516f313889ce88e24d7b9a9cb42f1589e0ccf6841ec1e3c6fd06b95e50a15e67ee95b1e8259af19"
+          "content": "e3fd0db93c737a008c96f08292e78a19279a60308dd38e279a757a493ec19611f9ec3380afa6a609b054ea0e61d2053ffea285f1285eb9a5cde883d447fb0905"
         }
       ]
     },
@@ -2705,10 +2825,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/metro@58.0.0#node_modules/@expo/metro",
+      "bom-ref": "pkg:npm/@expo/metro@58.1.1#node_modules/@expo/metro",
       "name": "@expo/metro",
-      "version": "58.0.0",
-      "purl": "pkg:npm/@expo/metro@58.0.0",
+      "version": "58.1.1",
+      "purl": "pkg:npm/@expo/metro@58.1.1",
       "licenses": [
         {
           "license": {
@@ -2719,16 +2839,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "3cc0fae348a10740b73aa9b40270d527ff2a17670a6d1504a86b923abe2d33f3936fd92dc6c42ab2249249e68e120742641ab6d00c514b477a587361847d8ffa"
+          "content": "13aa92f95a16d04368343fb511857e2c6bdf957c0581607b668c908fba3a8dd4e5d4d9699967f8273fd07aed72ae635dd8212e5109713938c9e38277da8a9215"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/metro-config@58.0.23#node_modules/@expo/metro-config",
+      "bom-ref": "pkg:npm/@expo/metro-config@58.0.29#node_modules/@expo/metro-config",
       "name": "@expo/metro-config",
-      "version": "58.0.23",
-      "purl": "pkg:npm/@expo/metro-config@58.0.23",
+      "version": "58.0.29",
+      "purl": "pkg:npm/@expo/metro-config@58.0.29",
       "licenses": [
         {
           "license": {
@@ -2739,27 +2859,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "70415daccc47e1c75d1fdac70e0d85c54025e05502ed306cf1df06604d6bfb35ce8ec49ca0aad084cb4b38fa887365448f77a1505beda3713272b120ad6724f8"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/@react-native/js-polyfills@0.88.1#node_modules/@expo/metro-config/node_modules/@react-native/js-polyfills",
-      "name": "@react-native/js-polyfills",
-      "version": "0.88.1",
-      "purl": "pkg:npm/@react-native/js-polyfills@0.88.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "07ad8eeb354c616ee42bc77122e0b0a5d279458708bc44fa22d49c9b4b1fb1389b26cfa5952d24ad455200e1e71149f795b14c7f0fa8fac35d59110e01ce857d"
+          "content": "33765ae0a78f924bc697cc0893cc57318cc41bca3a950e9be2a3bbc7c8a77cd05340067ddd410cf23152d5a909ca442cb876d741a8849c2831e0e82fcf6656bb"
         }
       ]
     },
@@ -2785,10 +2885,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/hermes-estree@0.36.1#node_modules/@expo/metro-config/node_modules/hermes-estree",
-      "name": "hermes-estree",
-      "version": "0.36.1",
-      "purl": "pkg:npm/hermes-estree@0.36.1",
+      "bom-ref": "pkg:npm/flow-estree@0.340.0#node_modules/@expo/metro-config/node_modules/flow-estree",
+      "name": "flow-estree",
+      "version": "0.340.0",
+      "purl": "pkg:npm/flow-estree@0.340.0",
       "licenses": [
         {
           "license": {
@@ -2799,16 +2899,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "82ebf59d0e8827b4bcdcd4453d6737480ec8059add342f646a9c0eabab97bc5e303feb030a08f341b28f0a8c989a8c99473ced17f9ff737ea5feb71c0994a20b"
+          "content": "2e961dccf587b1f0c07399cd995ad43cba3c51e745909aa8808c4dc953b5f6d1bba8186f3708ecf8ea384df581fb641ae1aac57afbb7bdd6f1479b5f5a9b39de"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/hermes-parser@0.36.1#node_modules/@expo/metro-config/node_modules/hermes-parser",
-      "name": "hermes-parser",
-      "version": "0.36.1",
-      "purl": "pkg:npm/hermes-parser@0.36.1",
+      "bom-ref": "pkg:npm/flow-parser@0.340.0#node_modules/@expo/metro-config/node_modules/flow-parser",
+      "name": "flow-parser",
+      "version": "0.340.0",
+      "purl": "pkg:npm/flow-parser@0.340.0",
       "licenses": [
         {
           "license": {
@@ -2819,7 +2919,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "180a4d938ccb1e2d945a8599664c7b2cd08e4b32d2739941e79a59fcf84aef27057a0eeee4b705f3ca7f59ba488b55d40ed1343291c4dee451deedca07b4e349"
+          "content": "cc1d4381970155eb3f8478ffba958a2e1ba41c02248feea0da8d32567c42c52d56ca2fd82d7e75df0f17a452c9eff2d4adb484ec2207240119f78b261ee8edf5"
         }
       ]
     },
@@ -2845,10 +2945,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/metro-file-map@58.0.6#node_modules/@expo/metro-file-map",
+      "bom-ref": "pkg:npm/@expo/metro-file-map@58.0.10#node_modules/@expo/metro-file-map",
       "name": "@expo/metro-file-map",
-      "version": "58.0.6",
-      "purl": "pkg:npm/@expo/metro-file-map@58.0.6",
+      "version": "58.0.10",
+      "purl": "pkg:npm/@expo/metro-file-map@58.0.10",
       "licenses": [
         {
           "license": {
@@ -2859,7 +2959,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "fa43c5237dbc052531a4aece3b490cdf53509581bfcfb58e4c849b3c4b98e1f319c6637f9cb9e62480cd1bc353b4ce591d794d3ea82346f76e931b6c04492fbb"
+          "content": "18c1bdfda28f36c9be3554a53803d660ec1b384fb3a4fdc4e91d2119534200ef994a28843ef74a68bdc97663482f763f0338c3f062d79b4b08246d6775611dc2"
         }
       ]
     },
@@ -2965,10 +3065,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/flow-estree@0.331.0#node_modules/@expo/metro/node_modules/flow-estree",
+      "bom-ref": "pkg:npm/flow-estree@0.340.0#node_modules/@expo/metro/node_modules/flow-estree",
       "name": "flow-estree",
-      "version": "0.331.0",
-      "purl": "pkg:npm/flow-estree@0.331.0",
+      "version": "0.340.0",
+      "purl": "pkg:npm/flow-estree@0.340.0",
       "licenses": [
         {
           "license": {
@@ -2979,16 +3079,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "1552d89122ff2136ff41704442f3563e33e8a111acc2e52d18ec2b1fea6e4a53039de364c72eb8d3e159b24fd37ca2fe6fb59bc3f160f454d4bf66cc403a63db"
+          "content": "2e961dccf587b1f0c07399cd995ad43cba3c51e745909aa8808c4dc953b5f6d1bba8186f3708ecf8ea384df581fb641ae1aac57afbb7bdd6f1479b5f5a9b39de"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/flow-parser@0.331.0#node_modules/@expo/metro/node_modules/flow-parser",
+      "bom-ref": "pkg:npm/flow-parser@0.340.0#node_modules/@expo/metro/node_modules/flow-parser",
       "name": "flow-parser",
-      "version": "0.331.0",
-      "purl": "pkg:npm/flow-parser@0.331.0",
+      "version": "0.340.0",
+      "purl": "pkg:npm/flow-parser@0.340.0",
       "licenses": [
         {
           "license": {
@@ -2999,16 +3099,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "bc465c1c896729e37c25256d6057338fcb1625f1c824e933f981b4d0efe8ba5fc17ad7beb756614e2f8ee894512c562f196fb22646746202f5ea24ad9db914a9"
+          "content": "cc1d4381970155eb3f8478ffba958a2e1ba41c02248feea0da8d32567c42c52d56ca2fd82d7e75df0f17a452c9eff2d4adb484ec2207240119f78b261ee8edf5"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro@0.87.1#node_modules/@expo/metro/node_modules/metro",
+      "bom-ref": "pkg:npm/metro@0.88.2#node_modules/@expo/metro/node_modules/metro",
       "name": "metro",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3019,16 +3119,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "d68c8b53d7a533b84f02c288a8aa2811e930c62b96af6efe31906151138f87371b5e1303c4aeb818f17f8425f0059569d45f3d3836af0ab06626d2f1f56b41a1"
+          "content": "e74ce062d11d57847d5d29f9cdb7ccfc15ab6ed40b7298fa061a7bdddb8e465809cc75f72c390dc10ca514f5765e8a595f304eb13d38eaf91ca0f3fd74970400"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-babel-transformer@0.87.1#node_modules/@expo/metro/node_modules/metro-babel-transformer",
+      "bom-ref": "pkg:npm/metro-babel-transformer@0.88.2#node_modules/@expo/metro/node_modules/metro-babel-transformer",
       "name": "metro-babel-transformer",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-babel-transformer@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-babel-transformer@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3039,16 +3139,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a2bbd1206a5bd322b5c8c6e4e583f776154a8e6a31524441f5f765b46271369a44aaeb3fd6d16936e7fd2a71854774238348b3a14ac9e33e9682806f7645cfac"
+          "content": "4394bcbd1b1dc29477e68024723c44d8d6715eb6080493d22aaeeea6d3e7fd8746ee2283f9098de6b825147afb76d1ae4411048a65b26b7b92bb250b77ede70e"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-cache@0.87.1#node_modules/@expo/metro/node_modules/metro-cache",
+      "bom-ref": "pkg:npm/metro-cache@0.88.2#node_modules/@expo/metro/node_modules/metro-cache",
       "name": "metro-cache",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-cache@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-cache@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3059,16 +3159,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "8ee34f6a3d178b9b642e9f22997aaf6d29c42228f0286dfa9bb3a214554932a12489447002390c1557a4dffc698b1d7e2d542a3bb923569dcfbeebc833ad6629"
+          "content": "1959246c88b79c30740510ba846b2858e3d1c8622c4f7898e38a8620ec0d2591a75c6ea2fb0ce5be232ee5ac19ea3feef4fd44b13ba4a66218b143bf652530ab"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-cache-key@0.87.1#node_modules/@expo/metro/node_modules/metro-cache-key",
+      "bom-ref": "pkg:npm/metro-cache-key@0.88.2#node_modules/@expo/metro/node_modules/metro-cache-key",
       "name": "metro-cache-key",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-cache-key@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-cache-key@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3079,16 +3179,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "b1ca9554f300d9cf9154ed76237c32303a79c429113cbb32adc1b841cdf17d4e49474116ff4b33dad8edcbee548cc52d1b4f6e88cd4a610f078d683b3905c7b7"
+          "content": "aea16de3b7ef28f545503ab107ef2f655ee7baaccb493256979ea227d40c08436ccd69767f97dfee39a7c47e213976fcf197dfd4dfa39c2683ef53225f580cf1"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-config@0.87.1#node_modules/@expo/metro/node_modules/metro-config",
+      "bom-ref": "pkg:npm/metro-config@0.88.2#node_modules/@expo/metro/node_modules/metro-config",
       "name": "metro-config",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-config@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-config@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3099,16 +3199,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "36690395cfea640768e604e4553b8ed80284fe485e9912911f9200f9229fa940498a02391aa6794ce5e1984a24865900ab38edf1dcb32a1cc8e851ef5e85da4d"
+          "content": "7dbf35e09a6443debc5a738ab8afca1366ad3efaa86da74223046ef04960f866ff1288962d316572ee2b78b739165ab6b5cb0c48970aa930e1041a813abe868a"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-core@0.87.1#node_modules/@expo/metro/node_modules/metro-core",
+      "bom-ref": "pkg:npm/metro-core@0.88.2#node_modules/@expo/metro/node_modules/metro-core",
       "name": "metro-core",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-core@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-core@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3119,16 +3219,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "c62cf3932ff8f9cfcc9339de81ef0e5b4e63edb49d337f553e8129b3ad527b8fa17f7d9442e8e66ef2ef204f7e5273fa90d10f5689a4d05c3c36c04af624509b"
+          "content": "affd1f286ac32cc3c9b6e2c4faa47dfdafa0a77b27975f70814a347ca13aee0ec20cc6f2f4fefa37e2d95ec069bf69d8a680f42c43b075be2c1dfa5fe11072a2"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-file-map@0.87.1#node_modules/@expo/metro/node_modules/metro-file-map",
+      "bom-ref": "pkg:npm/metro-file-map@0.88.2#node_modules/@expo/metro/node_modules/metro-file-map",
       "name": "metro-file-map",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-file-map@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-file-map@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3139,16 +3239,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "f6c3ee342a230b7a52e2f8fe64f63b1579871a974979c917b8a5d0ac301f26f65ceb4005f28c11153908f17770970ae63c8076c3ef8aada2bd14c117bc2e3027"
+          "content": "d31134abccdf86aed70403822cb2c3d5341ef8e4a4a5e95b7a151fffc9f8a2a2a43f0682b96349e0d0206c0aa09dd38b159107670c59947498d2782a27ecedaf"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-minify-terser@0.87.1#node_modules/@expo/metro/node_modules/metro-minify-terser",
+      "bom-ref": "pkg:npm/metro-minify-terser@0.88.2#node_modules/@expo/metro/node_modules/metro-minify-terser",
       "name": "metro-minify-terser",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-minify-terser@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-minify-terser@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3159,16 +3259,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "60ae24d683b5c15e3c85f13e35bc36ac90a702079a6f3ae04ffc47e616b99fd81b2b8a771d8142f3df1c111522c9397dbd1879f0235389745cf3c7fbcba3df2a"
+          "content": "90483ca0329e21405b9dcb4da73727af83e190875013f31c4c3199a678d0eb6d8691a7122a371899891f87298d0a495c8afdfca2ffdfda7aa7759aeabdfeb572"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-resolver@0.87.1#node_modules/@expo/metro/node_modules/metro-resolver",
+      "bom-ref": "pkg:npm/metro-resolver@0.88.2#node_modules/@expo/metro/node_modules/metro-resolver",
       "name": "metro-resolver",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-resolver@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-resolver@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3179,16 +3279,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "1571ff6eb63af704fab0fc5a496f0184c983183ffa8ab981aff70be2b522f955b0a91de96ef75c7d439fca3707b9c810ee97b9216df1258db578728b54a36e99"
+          "content": "3fa9fce45d43dfc590a8d5beff70cbf2f3701f46d7cddfbae67f84fd25f7e47ea07c58a0027de4079d661d9f1e12fa7dbc2bba5d46c1ca7fef59474c01d45b32"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-runtime@0.87.1#node_modules/@expo/metro/node_modules/metro-runtime",
+      "bom-ref": "pkg:npm/metro-runtime@0.88.2#node_modules/@expo/metro/node_modules/metro-runtime",
       "name": "metro-runtime",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-runtime@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-runtime@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3199,16 +3299,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "9237ae4af227b0ce8ecc18e4090b16c6792b29914c2ad9e40a5dfca1759123d9431acd8bf611acf536a4f6c41827d87782d0ee8e7781ef0662a3e8ab82a24a0f"
+          "content": "0456592eb74b0d66eef7676d442bacddacecfee2945b297c47096e9555dcf7da4a150baeaf25eba87b40105270de1affff29831272056e0dcbeaba9720f6d0b2"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-source-map@0.87.1#node_modules/@expo/metro/node_modules/metro-source-map",
+      "bom-ref": "pkg:npm/metro-source-map@0.88.2#node_modules/@expo/metro/node_modules/metro-source-map",
       "name": "metro-source-map",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-source-map@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-source-map@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3219,16 +3319,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "06aa66d0f046772e77a6280825be07445ed0c43da950e7604a6561ff80166cfeb7e64482bfe63a96d5715198129f34bf41b4a6cf20868a39913e55cc8f6fea1f"
+          "content": "578b8f77fad6156c323e8dfdafc222a121ce3d6a6137d9e4fb70d8206c511325ea05e39a22a1f7d8f4a82419f2b8cb44bc88e5753ad9c20da8e0f26b603c75ac"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-symbolicate@0.87.1#node_modules/@expo/metro/node_modules/metro-symbolicate",
+      "bom-ref": "pkg:npm/metro-symbolicate@0.88.2#node_modules/@expo/metro/node_modules/metro-symbolicate",
       "name": "metro-symbolicate",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-symbolicate@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-symbolicate@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3239,16 +3339,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "adc1afc1a6eb83495b5c644644a975e0f637332dfe7649e8da365885d244b87d839a34ed4e45796d8c20b68e09b55fcb6defac5c4e863b550683ae78e37d2ea3"
+          "content": "fc5ac58c8f14475411fc5383f94260127e423274ff8c603c5eeb27d7d2edd59809ad3b7d17d1ede37edc2e71ee76c411cbbda35f30c6b9a65d006e90fd03c04b"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-transform-plugins@0.87.1#node_modules/@expo/metro/node_modules/metro-transform-plugins",
+      "bom-ref": "pkg:npm/metro-transform-plugins@0.88.2#node_modules/@expo/metro/node_modules/metro-transform-plugins",
       "name": "metro-transform-plugins",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-transform-plugins@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-transform-plugins@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3259,16 +3359,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a8c889ff1f957eaba614925279f292ea78fcba88f30b6f5bdbf68af2f94cb8500122a1a30ee70808439777662dea4fd730502001c689bd2854393d072f261a3f"
+          "content": "912a8c09c1d950c9d97b36fdbe6334168c9aa24db9fce4608e07036f1a8b45b18d1b6187301e688ac9552a4eca3d7a952fdaa9e1366fd3f86bf1a6b0d2dfb93e"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/metro-transform-worker@0.87.1#node_modules/@expo/metro/node_modules/metro-transform-worker",
+      "bom-ref": "pkg:npm/metro-transform-worker@0.88.2#node_modules/@expo/metro/node_modules/metro-transform-worker",
       "name": "metro-transform-worker",
-      "version": "0.87.1",
-      "purl": "pkg:npm/metro-transform-worker@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/metro-transform-worker@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3279,7 +3379,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "54ececdce578d3916e38b61d021a80db0b27d45f65bee7835713032ef08a690e3853eca49c8aa9849f5e3238ec1b02c366226af6c5b70cc2e18c3dbb271420a9"
+          "content": "2426b5aefa0d3312089aea615c21035f880c0fd1fef80aab320ea513e4b9cd1599e1cd72cb39a2e6b1326a18b5381c077cda9eae93fde7cfae020aa9867acb16"
         }
       ]
     },
@@ -3365,10 +3465,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/ob1@0.87.1#node_modules/@expo/metro/node_modules/ob1",
+      "bom-ref": "pkg:npm/ob1@0.88.2#node_modules/@expo/metro/node_modules/ob1",
       "name": "ob1",
-      "version": "0.87.1",
-      "purl": "pkg:npm/ob1@0.87.1",
+      "version": "0.88.2",
+      "purl": "pkg:npm/ob1@0.88.2",
       "licenses": [
         {
           "license": {
@@ -3379,16 +3479,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "8bc880f2e8a3d20d584334bcb8e24f4910a0c038cef706ab207500bb516a8fcefb59cdf095fc436018a861680a4c1176f9445526db720d6484a6677df6796fb5"
+          "content": "7c94eb74bcb11c80a7dea488ea8ce5d5f88cb9e26deff2448eed6d81330b2a2eae94f6197ca2026bbc5c95481efa30ed309a2c279c22198056ec3e765a30c2b2"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/ws@7.5.14#node_modules/@expo/metro/node_modules/ws",
+      "bom-ref": "pkg:npm/ws@7.5.16#node_modules/@expo/metro/node_modules/ws",
       "name": "ws",
-      "version": "7.5.14",
-      "purl": "pkg:npm/ws@7.5.14",
+      "version": "7.5.16",
+      "purl": "pkg:npm/ws@7.5.16",
       "licenses": [
         {
           "license": {
@@ -3399,7 +3499,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "bbd3a2da743c4999d35007fab292cb285e53caaa06dcd6dbadde1a8ba4a3a383f6e1bc9c0dec2142ab4d3088386c5a67a47fd30f8aa4e08b805614f41c822aba"
+          "content": "f026d74ed41262b020f139ee48543a64344dfe135de61833148681e4cfaa8a7b5490c41d0c9674b5f28550fec9e19329bf840a852a21cebf8326fc4e271ef93d"
         }
       ]
     },
@@ -3549,10 +3649,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/plist@0.10.2#node_modules/@expo/plist",
+      "bom-ref": "pkg:npm/@expo/plist@0.10.3#node_modules/@expo/plist",
       "name": "@expo/plist",
-      "version": "0.10.2",
-      "purl": "pkg:npm/@expo/plist@0.10.2",
+      "version": "0.10.3",
+      "purl": "pkg:npm/@expo/plist@0.10.3",
       "licenses": [
         {
           "license": {
@@ -3563,16 +3663,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "91a0837462ed7b392de6cd70ee209a212349f9190d69cff5c8161813c5f25cb489bb773318764acc9190f1f14eae91069ba19d9481c5a7355e885d35655c87ca"
+          "content": "8338d588c0bfbdf4ade140b2013675a721b3884151a1f379d516b423f53023b14bd3c74bb5faa25baeded541751b5d633fa07e8f8e4a220c3d854e7ac40313a5"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/prebuild-config@58.0.20#node_modules/@expo/prebuild-config",
+      "bom-ref": "pkg:npm/@expo/prebuild-config@58.0.22#node_modules/@expo/prebuild-config",
       "name": "@expo/prebuild-config",
-      "version": "58.0.20",
-      "purl": "pkg:npm/@expo/prebuild-config@58.0.20",
+      "version": "58.0.22",
+      "purl": "pkg:npm/@expo/prebuild-config@58.0.22",
       "licenses": [
         {
           "license": {
@@ -3583,7 +3683,27 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "96a5cae5dea78b630234efcc6ee5e1a23282f88cbf81a626d1adef55e6f07ff9e3a1ed45a778b0f265c3c28a1f9af9736771cef9b78bed7097e9ee99118995ca"
+          "content": "470982d8b897e28b36b2d8ff56ac1532013b5e2c63ac1609935840350b23b6442ccb678571ca8c80a694950d6fad853998e753df5cbc0bf8ef98eb6c6d4f00d7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@react-native/normalize-colors@0.88.2#node_modules/@expo/prebuild-config/node_modules/@react-native/normalize-colors",
+      "name": "@react-native/normalize-colors",
+      "version": "0.88.2",
+      "purl": "pkg:npm/@react-native/normalize-colors@0.88.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "98dc8f228c0e545ebd4ed6a951a98849105dbd4779287325521473ef6f37ed7a19c9090bfd733a5ffa1aee53254ad87e5b2325ced3c4890b6658e8832b452d95"
         }
       ]
     },
@@ -3649,10 +3769,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/router-server@58.0.23#node_modules/@expo/router-server",
+      "bom-ref": "pkg:npm/@expo/router-server@58.0.28#node_modules/@expo/router-server",
       "name": "@expo/router-server",
-      "version": "58.0.23",
-      "purl": "pkg:npm/@expo/router-server@58.0.23",
+      "version": "58.0.28",
+      "purl": "pkg:npm/@expo/router-server@58.0.28",
       "licenses": [
         {
           "license": {
@@ -3663,7 +3783,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "55c77f9ac927d81486b7d75503300a9541466da81f525313dda7d3824c3b283a67f29c2d91b9ba338835d75e7c39c552675d26dd52efa3249e64314fb241cb69"
+          "content": "29d5ceec713b2c629e88c82cb1f23ffd69db7ea55a3e442d444b7ee68239268765846ef882fa8f67b26fdb62c026406774b54afa67509dfd9e6c3b6eb0b662ae"
         }
       ]
     },
@@ -3789,10 +3909,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@expo/ws-tunnel@2.1.0#node_modules/@expo/ws-tunnel",
+      "bom-ref": "pkg:npm/@expo/ws-tunnel@2.1.2#node_modules/@expo/ws-tunnel",
       "name": "@expo/ws-tunnel",
-      "version": "2.1.0",
-      "purl": "pkg:npm/@expo/ws-tunnel@2.1.0",
+      "version": "2.1.2",
+      "purl": "pkg:npm/@expo/ws-tunnel@2.1.2",
       "licenses": [
         {
           "license": {
@@ -3803,7 +3923,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "2d6dcb9e81b18ee50538e19ad7eea702615ec71f507318a41b247960330fa829f6885b679b53a913efb5bfccd62cab22918751cf07f955cb00b44c65de5db7ac"
+          "content": "acbd66e85a28da7b208d3d854d7189bf6f5cb4da2909f37188fd53467b48e1926ddbe095022e12f75fbd7911f2a01769ff4b0033d5c6144b79a6855a8873f389"
         }
       ]
     },
@@ -4396,10 +4516,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@isaacs/nonrecursive-glob-match@1.1.0#node_modules/@isaacs/nonrecursive-glob-match",
+      "bom-ref": "pkg:npm/@isaacs/nonrecursive-glob-match@1.1.13#node_modules/@isaacs/nonrecursive-glob-match",
       "name": "@isaacs/nonrecursive-glob-match",
-      "version": "1.1.0",
-      "purl": "pkg:npm/@isaacs/nonrecursive-glob-match@1.1.0",
+      "version": "1.1.13",
+      "purl": "pkg:npm/@isaacs/nonrecursive-glob-match@1.1.13",
       "licenses": [
         {
           "license": {
@@ -4410,7 +4530,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "18f9bf0dbbe4e512e68519f15c86bb9d3a4ad31b65e04d308f432c96cb8d889d45211394fb6fbd960502fdd805ec4cb84025a17c4b20c6294c44c09d1cf7c37f"
+          "content": "6a9d877456111953adbe5116728e14eabae8286f1e1488d50993e081b081cdcb4643f6ff53a005a5f62241acc4929a3b687c5fe9eeeb2638ee46db5b7200b295"
         }
       ]
     },
@@ -4784,10 +4904,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-darwin-arm64@0.1.14#node_modules/@noxcturnal/noxcturnal-darwin-arm64",
+      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-darwin-arm64@0.2.5#node_modules/@noxcturnal/noxcturnal-darwin-arm64",
       "name": "@noxcturnal/noxcturnal-darwin-arm64",
-      "version": "0.1.14",
-      "purl": "pkg:npm/@noxcturnal/noxcturnal-darwin-arm64@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/@noxcturnal/noxcturnal-darwin-arm64@0.2.5",
       "licenses": [
         {
           "license": {
@@ -4798,17 +4918,17 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "e60d5fbed7e60ec683ccda2a66270eed429451a1a6f47393272df428dc576d2251ade2ce4302b47ddd30b800343846c180949002f55d028be98d3e47bd84485b"
+          "content": "b5ecb066c815bc7664849f0f30eeb27aefc8b639ea4216afc1021ed85cd03e6a32f580e312e5714017d5a45be93575658336d53c19509023e25f9d9adc329c01"
         }
       ],
       "scope": "optional"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-darwin-x64@0.1.14#node_modules/@noxcturnal/noxcturnal-darwin-x64",
+      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-darwin-x64@0.2.5#node_modules/@noxcturnal/noxcturnal-darwin-x64",
       "name": "@noxcturnal/noxcturnal-darwin-x64",
-      "version": "0.1.14",
-      "purl": "pkg:npm/@noxcturnal/noxcturnal-darwin-x64@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/@noxcturnal/noxcturnal-darwin-x64@0.2.5",
       "licenses": [
         {
           "license": {
@@ -4819,17 +4939,17 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "ae767c2d16bead83b21e63d2d8fa4f83144769e534cc967b222f21bae00c6c00df24719c786054f12418a9defe56cd55c1251cc519b804c0b8f902f522076aac"
+          "content": "a8855448caa3da1878c693b4c361c4ac22fd0ff0209c3e0d063312109a32ffee8f38a3a2d1301f22f6d4ce237f6612875e11170c5bb56842e46559b8c9a2a45b"
         }
       ],
       "scope": "optional"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-linux-arm64-gnu@0.1.14#node_modules/@noxcturnal/noxcturnal-linux-arm64-gnu",
+      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-linux-arm64-gnu@0.2.5#node_modules/@noxcturnal/noxcturnal-linux-arm64-gnu",
       "name": "@noxcturnal/noxcturnal-linux-arm64-gnu",
-      "version": "0.1.14",
-      "purl": "pkg:npm/@noxcturnal/noxcturnal-linux-arm64-gnu@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/@noxcturnal/noxcturnal-linux-arm64-gnu@0.2.5",
       "licenses": [
         {
           "license": {
@@ -4840,17 +4960,17 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "f5266888d6842b0149d15edc829a028c72e1f347ddf3fc0026b6c6d55591f0325f91b541bd7862a539f1108499d0b762766b61a55a348b61a223a4e851d92692"
+          "content": "acfc8012464fce80a0f78d0c71d4b96fe6d5f6ef2e628c4e414dfebe1d2954e18cbc77f0f59c68d19a43d586abbd621f00ab0c4164c0d7a083ab5ba8e59a05c0"
         }
       ],
       "scope": "optional"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-linux-arm64-musl@0.1.14#node_modules/@noxcturnal/noxcturnal-linux-arm64-musl",
+      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-linux-arm64-musl@0.2.5#node_modules/@noxcturnal/noxcturnal-linux-arm64-musl",
       "name": "@noxcturnal/noxcturnal-linux-arm64-musl",
-      "version": "0.1.14",
-      "purl": "pkg:npm/@noxcturnal/noxcturnal-linux-arm64-musl@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/@noxcturnal/noxcturnal-linux-arm64-musl@0.2.5",
       "licenses": [
         {
           "license": {
@@ -4861,17 +4981,17 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "771657a3b5e3d34c3c79e15a73e7afffbe6525dffad86494217e30c02376c989faafd26b8a6dc327ac8a559c267ea1c3134bf9e5366c89fd3fbdd84d1711577d"
+          "content": "fd57d33909faf0678e33e80d158a4d0dce1e08f0746790715f783b85bacdece4f60bef55033e81cf4057da988fd6d234a75a609a8ba5a70c34f5caa7c5e4527d"
         }
       ],
       "scope": "optional"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-linux-x64-gnu@0.1.14#node_modules/@noxcturnal/noxcturnal-linux-x64-gnu",
+      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-linux-x64-gnu@0.2.5#node_modules/@noxcturnal/noxcturnal-linux-x64-gnu",
       "name": "@noxcturnal/noxcturnal-linux-x64-gnu",
-      "version": "0.1.14",
-      "purl": "pkg:npm/@noxcturnal/noxcturnal-linux-x64-gnu@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/@noxcturnal/noxcturnal-linux-x64-gnu@0.2.5",
       "licenses": [
         {
           "license": {
@@ -4882,17 +5002,17 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "7a4df4f7cfd34be31adaf2548f3a48667854ef496bc85cc53c474a750e6efb5c34d102af320d2d7856b699e7351fcfe774aef8ff1616cbc7b877dd94cfeb3d0e"
+          "content": "daf45a0f136de5c5a8c90d12eed024656070e7e63f15de0e17d09beabd8025cf12d55788b2f6f1eb8bd4c30cccff941b15bbfa96a666050660ba6b620c55b7a8"
         }
       ],
       "scope": "optional"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-linux-x64-musl@0.1.14#node_modules/@noxcturnal/noxcturnal-linux-x64-musl",
+      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-linux-x64-musl@0.2.5#node_modules/@noxcturnal/noxcturnal-linux-x64-musl",
       "name": "@noxcturnal/noxcturnal-linux-x64-musl",
-      "version": "0.1.14",
-      "purl": "pkg:npm/@noxcturnal/noxcturnal-linux-x64-musl@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/@noxcturnal/noxcturnal-linux-x64-musl@0.2.5",
       "licenses": [
         {
           "license": {
@@ -4903,17 +5023,17 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "a9b957caf1a10f91e82522b7d90f1837a3e7133e063d782bd8a2e04ada511b5a06f3e0513e5aea64269045b408e419f72fc359f8e8f219684b106d6481dcc707"
+          "content": "5baa3842d8ab03f28ac5bfb4d3b8f96373f03c095fd95ca76027e2c320f4b78904cbfe09e8097bba55cc1040e65e837c88e936fe5d177aac221972b30ce658f6"
         }
       ],
       "scope": "optional"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-win32-arm64-msvc@0.1.14#node_modules/@noxcturnal/noxcturnal-win32-arm64-msvc",
+      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-win32-arm64-msvc@0.2.5#node_modules/@noxcturnal/noxcturnal-win32-arm64-msvc",
       "name": "@noxcturnal/noxcturnal-win32-arm64-msvc",
-      "version": "0.1.14",
-      "purl": "pkg:npm/@noxcturnal/noxcturnal-win32-arm64-msvc@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/@noxcturnal/noxcturnal-win32-arm64-msvc@0.2.5",
       "licenses": [
         {
           "license": {
@@ -4924,17 +5044,17 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "2bd43cda5df68ee13fa7b09aea9dfaac059f373391902ca82f447668352aded9183a68afbb7c537b09f15300cb4f30c8b8bb0c81be278b2e6faedaf821774d5f"
+          "content": "f4f047d7207b59eed2dbccdc7a08364f2e61e523e6adc2d509f68620ad675d00f31972f7746fe37dad560736c76314b80e6c064f6263e478caaf3c9a5a219503"
         }
       ],
       "scope": "optional"
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-win32-x64-msvc@0.1.14#node_modules/@noxcturnal/noxcturnal-win32-x64-msvc",
+      "bom-ref": "pkg:npm/@noxcturnal/noxcturnal-win32-x64-msvc@0.2.5#node_modules/@noxcturnal/noxcturnal-win32-x64-msvc",
       "name": "@noxcturnal/noxcturnal-win32-x64-msvc",
-      "version": "0.1.14",
-      "purl": "pkg:npm/@noxcturnal/noxcturnal-win32-x64-msvc@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/@noxcturnal/noxcturnal-win32-x64-msvc@0.2.5",
       "licenses": [
         {
           "license": {
@@ -4945,7 +5065,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "aa288e2cb4146272d96a2dedada5b1f74cb330b199964bf018d60c1641b0e4cc273227d581f977677a281624986952a391362ac4117dace0af8452fac976a8c4"
+          "content": "84242614c4b335fc3b4dfa282bdea5ef3ead88e7618be4d4ea2b38795ef37c26c3d55cabb781a24afdcf1582c9330d14c1f8dfdae9baf57e51efa77eb179a734"
         }
       ],
       "scope": "optional"
@@ -4987,6 +5107,46 @@
         {
           "alg": "SHA-512",
           "content": "04b6f9145ecd8208066220ac03b28a90adaa1619f42beea2197388fb851c77e1bb4686f3c3d1ade16b16c312edf8e77e1befe1caa7f3f004a893258567a55c2f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@react-native/babel-plugin-codegen@0.88.2#node_modules/@react-native/babel-plugin-codegen",
+      "name": "@react-native/babel-plugin-codegen",
+      "version": "0.88.2",
+      "purl": "pkg:npm/@react-native/babel-plugin-codegen@0.88.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "62d24229fcc59c628e00646b261353becfde4650fe16cf13201ef899697d65659d33aaeb7de6da61bfcfb4dbea2bc669c2f069264f5444ec371c236ea7d50562"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@react-native/codegen@0.88.2#node_modules/@react-native/babel-plugin-codegen/node_modules/@react-native/codegen",
+      "name": "@react-native/codegen",
+      "version": "0.88.2",
+      "purl": "pkg:npm/@react-native/codegen@0.88.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "82152d37ccacce951d3100f4e6f7814cf0b5ba4d267400802f5e973dc28ee076c381a64fc4c0f4da33e86f10c66a84046c0da8d528d3a80061ed9d2ab35cd00a"
         }
       ]
     },
@@ -5272,6 +5432,26 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/@react-native/js-polyfills@0.88.2#node_modules/@react-native/js-polyfills",
+      "name": "@react-native/js-polyfills",
+      "version": "0.88.2",
+      "purl": "pkg:npm/@react-native/js-polyfills@0.88.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a9d9ab5adab06f2c1351452420e18d616426fd90067693044150a3638a0196f3dd685f122f12a1bea4d7f23a4f513709d82e962210e498b127eba27469a78104"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/@react-native/normalize-colors@0.88.1#node_modules/@react-native/normalize-colors",
       "name": "@react-native/normalize-colors",
       "version": "0.88.1",
@@ -5478,6 +5658,86 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/@types/babel__core@7.20.5#node_modules/@types/babel__core",
+      "name": "@types/babel__core",
+      "version": "7.20.5",
+      "purl": "pkg:npm/@types/babel__core@7.20.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "aa8429ad9bf3e70405270303a9eb1e4575afdeba8cbe18296d715f5725a16f1f57e3b3ce200ea2ffe75779f12664aa0080e69375a22035232a30853ad72472cc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@types/babel__generator@7.27.1#node_modules/@types/babel__generator",
+      "name": "@types/babel__generator",
+      "version": "7.27.1",
+      "purl": "pkg:npm/@types/babel__generator@7.27.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2909a927916b7daae21d591383ca0ddc01a611a24b5d72cb1da8a7e93332d98e8ff8b6a4fca8eba344d952c7251e7358c5956bf5df7a68f549e1d8fa9d3421da"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@types/babel__template@7.4.4#node_modules/@types/babel__template",
+      "name": "@types/babel__template",
+      "version": "7.4.4",
+      "purl": "pkg:npm/@types/babel__template@7.4.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "87f354692c86e44cb1048a7c611c68e1131edbfa9082fca8c11c1533385884108e35b5bc3d4b20e2590532b86066151ee73dcbdcc88b0eebf227f09a3dad80f0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@types/babel__traverse@7.28.0#node_modules/@types/babel__traverse",
+      "name": "@types/babel__traverse",
+      "version": "7.28.0",
+      "purl": "pkg:npm/@types/babel__traverse@7.28.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f0fbdc5dfef48130d9060b7da6dc49f1e9417818dc2ce01c3ada0efe63c98ed8e2d7e09d19b1e09bbee89b51abb0fc6c884fae5c8a4d48aeb8518688c105dde1"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/@types/body-parser@1.19.6#node_modules/@types/body-parser",
       "name": "@types/body-parser",
       "version": "1.19.6",
@@ -5515,8 +5775,7 @@
           "alg": "SHA-512",
           "content": "2bab9139fd4b0fcf2e0d0a890a4b40e32ccbd586002ba3607ec234bff9938323ca5ac5f50a72745cf48385589e8ebbb519c4642d66fc465cc560946a1946daba"
         }
-      ],
-      "scope": "excluded"
+      ]
     },
     {
       "type": "library",
@@ -5873,6 +6132,46 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/@types/source-map@0.5.2#node_modules/@types/source-map",
+      "name": "@types/source-map",
+      "version": "0.5.2",
+      "purl": "pkg:npm/@types/source-map@0.5.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fbec385a631b937752dd47871b3006fb124e4b3e57aad8f2b3f4c192a1b7aa9dd279613b5b07b3a9ee5e07b079d5cc54ca1e0f5bb6f0568b69b0b7412b40fc73"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/@types/ws@7.4.7#node_modules/@types/ws",
+      "name": "@types/ws",
+      "version": "7.4.7",
+      "purl": "pkg:npm/@types/ws@7.4.7",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2506db9b165365e85d7368accc62ace680b73459e379acbb9ad016addb7ba8db4054ad20d7d9ae029cc0cb86e6f5bcb3efdc5ad999cefc13810b647c442e4bc3"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/@types/yargs@17.0.35#node_modules/@types/yargs",
       "name": "@types/yargs",
       "version": "17.0.35",
@@ -6097,10 +6396,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/agent-cli-detector@0.1.7#node_modules/agent-cli-detector",
+      "bom-ref": "pkg:npm/agent-cli-detector@0.1.8#node_modules/agent-cli-detector",
       "name": "agent-cli-detector",
-      "version": "0.1.7",
-      "purl": "pkg:npm/agent-cli-detector@0.1.7",
+      "version": "0.1.8",
+      "purl": "pkg:npm/agent-cli-detector@0.1.8",
       "licenses": [
         {
           "license": {
@@ -6111,7 +6410,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "77c3960d57593208e12d44fd64f812bff05d14517da55bac702d097544b3ddb8f0135e60729eaefe8d3f268a0cdb2c80582e3d2938458579604d745af41ef29e"
+          "content": "a3d88cd9e4de3e0ef3ad940da02f340e0963bf3e77bba313d043de06c8512a2a449762b7f36e66b61c50086b18907a1bee9159fd50b0297309279a9af19e3810"
         }
       ]
     },
@@ -6437,10 +6736,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/babel-preset-expo@58.0.26#node_modules/babel-preset-expo",
+      "bom-ref": "pkg:npm/babel-preset-expo@58.0.32#node_modules/babel-preset-expo",
       "name": "babel-preset-expo",
-      "version": "58.0.26",
-      "purl": "pkg:npm/babel-preset-expo@58.0.26",
+      "version": "58.0.32",
+      "purl": "pkg:npm/babel-preset-expo@58.0.32",
       "licenses": [
         {
           "license": {
@@ -6451,47 +6750,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "6421f49d117a4f94f19f6afb16a63aeb17183769e2f345b31f7b27040d291461d9a4c79281a0039dbe632663c612758a71bee9df85621857f5ee35e8150d731a"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/@react-native/babel-plugin-codegen@0.88.1#node_modules/babel-preset-expo/node_modules/@react-native/babel-plugin-codegen",
-      "name": "@react-native/babel-plugin-codegen",
-      "version": "0.88.1",
-      "purl": "pkg:npm/@react-native/babel-plugin-codegen@0.88.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "dabeda784ddd5eede16b01cd60781acd6425f4c24d8dc9c0fe0c4b02914ada03ccc4108b89038755449a7a60d0cf898a3ece6cbee95b86d0de871a3a2f34f3a5"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/babel-plugin-syntax-hermes-parser@0.36.1#node_modules/babel-preset-expo/node_modules/babel-plugin-syntax-hermes-parser",
-      "name": "babel-plugin-syntax-hermes-parser",
-      "version": "0.36.1",
-      "purl": "pkg:npm/babel-plugin-syntax-hermes-parser@0.36.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "c9c76ec096ef76f20c995be5019a868204bea66e44bb8064f69715f529b66783c935156c2a4bf483bbc78fe2deb82d601d3785ebbb095c53aaeb5225a826b684"
+          "content": "dd42fb61cb61e59e2be8972930544f670afa43ac916993d0e8d6433ba92473462266827bcbb946327990dacf859e8e70e9a1b8daca8974800e29eea56c115221"
         }
       ]
     },
@@ -6517,10 +6776,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/hermes-estree@0.36.1#node_modules/babel-preset-expo/node_modules/hermes-estree",
-      "name": "hermes-estree",
-      "version": "0.36.1",
-      "purl": "pkg:npm/hermes-estree@0.36.1",
+      "bom-ref": "pkg:npm/flow-estree@0.340.0#node_modules/babel-preset-expo/node_modules/flow-estree",
+      "name": "flow-estree",
+      "version": "0.340.0",
+      "purl": "pkg:npm/flow-estree@0.340.0",
       "licenses": [
         {
           "license": {
@@ -6531,16 +6790,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "82ebf59d0e8827b4bcdcd4453d6737480ec8059add342f646a9c0eabab97bc5e303feb030a08f341b28f0a8c989a8c99473ced17f9ff737ea5feb71c0994a20b"
+          "content": "2e961dccf587b1f0c07399cd995ad43cba3c51e745909aa8808c4dc953b5f6d1bba8186f3708ecf8ea384df581fb641ae1aac57afbb7bdd6f1479b5f5a9b39de"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/hermes-parser@0.36.1#node_modules/babel-preset-expo/node_modules/hermes-parser",
-      "name": "hermes-parser",
-      "version": "0.36.1",
-      "purl": "pkg:npm/hermes-parser@0.36.1",
+      "bom-ref": "pkg:npm/flow-parser@0.340.0#node_modules/babel-preset-expo/node_modules/flow-parser",
+      "name": "flow-parser",
+      "version": "0.340.0",
+      "purl": "pkg:npm/flow-parser@0.340.0",
       "licenses": [
         {
           "license": {
@@ -6551,7 +6810,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "180a4d938ccb1e2d945a8599664c7b2cd08e4b32d2739941e79a59fcf84aef27057a0eeee4b705f3ca7f59ba488b55d40ed1343291c4dee451deedca07b4e349"
+          "content": "cc1d4381970155eb3f8478ffba958a2e1ba41c02248feea0da8d32567c42c52d56ca2fd82d7e75df0f17a452c9eff2d4adb484ec2207240119f78b261ee8edf5"
         }
       ]
     },
@@ -6717,10 +6976,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/brace-expansion@5.1.0#node_modules/brace-expansion",
+      "bom-ref": "pkg:npm/brace-expansion@5.1.6#node_modules/brace-expansion",
       "name": "brace-expansion",
-      "version": "5.1.0",
-      "purl": "pkg:npm/brace-expansion@5.1.0",
+      "version": "5.1.6",
+      "purl": "pkg:npm/brace-expansion@5.1.6",
       "licenses": [
         {
           "license": {
@@ -6731,27 +6990,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "69ad750efe3dd462a762ac5aba5dda449d2ccdec3bc8c24c7d93e7a83e383631ab657a23eb6978d4e1030e97690b8784d8ff3cbc115f2ee4b2461a46f75354be"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/braces@3.0.3#node_modules/braces",
-      "name": "braces",
-      "version": "3.0.3",
-      "purl": "pkg:npm/braces@3.0.3",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "c906d780efce499543d88b222e5ae8fbb1dfe90d7c109aca484b1da0ccca78f29772dde0bc3f282dc390748cc6ba9af9163f840def203bf9717350737cca71bc"
+          "content": "e6510543e974c9cc329d191cedff429f2df63dedad981bc4d86eeab655d1f9b168dbbd23f4dd2fe69503b89403cdbcc53f05631048a3b3bd0531e027bf86ec4b"
         }
       ]
     },
@@ -7197,10 +7436,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/negotiator@0.6.4#node_modules/compression/node_modules/negotiator",
+      "bom-ref": "pkg:npm/negotiator@0.6.5#node_modules/compression/node_modules/negotiator",
       "name": "negotiator",
-      "version": "0.6.4",
-      "purl": "pkg:npm/negotiator@0.6.4",
+      "version": "0.6.5",
+      "purl": "pkg:npm/negotiator@0.6.5",
       "licenses": [
         {
           "license": {
@@ -7211,7 +7450,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "9b2453dc38963c7aa1a393eb25a211c9a32fda48187f499456004d39832e087e4a8b5c8489069ffd926e43ada7be9738e302f95836d35fbc86262d4d79ebf0f3"
+          "content": "bd6f631e8121e61f4b845ab5b72e541e44ca8f8d40e0a5c5c4d846b7d3632e07ed83ef74cccd09ced103d7a8116bda7e6fff11dfa002c014e89a5b105605e715"
         }
       ]
     },
@@ -7417,10 +7656,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/core-js-compat@3.51.0#node_modules/core-js-compat",
+      "bom-ref": "pkg:npm/core-js-compat@3.52.0#node_modules/core-js-compat",
       "name": "core-js-compat",
-      "version": "3.51.0",
-      "purl": "pkg:npm/core-js-compat@3.51.0",
+      "version": "3.52.0",
+      "purl": "pkg:npm/core-js-compat@3.52.0",
       "licenses": [
         {
           "license": {
@@ -7431,7 +7670,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "e76afa7e45e0c6fe062cc8e615c316471ed7f5bc34ef5c534ddac371dc8f191a94da813ef69086d1b00e3227d205d2f0d0944164a105d2adc1e79a8f94bb84f2"
+          "content": "2e6b356adaa57ca3c9c9ce1e07784c60da1151605af25ca0d93c99c1f7f635d9c64cb722b8e2e925f9ef6aeadf6ffe4bde96438aa897bc9e951e3d92421554bb"
         }
       ]
     },
@@ -7457,10 +7696,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/cross-spawn@7.0.6#node_modules/cross-spawn",
+      "bom-ref": "pkg:npm/cross-spawn@7.1.2#node_modules/cross-spawn",
       "name": "cross-spawn",
-      "version": "7.0.6",
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "version": "7.1.2",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
       "licenses": [
         {
           "license": {
@@ -7471,7 +7710,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "b95d903963f69d6ceccb668ca7c69189b862f5d9731791e0879487681f4e893184c834e2249cb1d2ecb9d505ddc966ed00736e6b85c9cd429c6b73b3294777bc"
+          "content": "f013cadabfac2960bcb038a74702f0ac532ada55d3041c33618101f4b882ce77ccbab3a2e053af41f96add738b186f873dd3125697be93fb3debe02d0c43a03e"
         }
       ]
     },
@@ -7879,6 +8118,26 @@
     },
     {
       "type": "library",
+      "bom-ref": "pkg:npm/escape-string-regexp@1.0.5#node_modules/escape-string-regexp",
+      "name": "escape-string-regexp",
+      "version": "1.0.5",
+      "purl": "pkg:npm/escape-string-regexp@1.0.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bdb468ac1e455105af95ad7a53c47faa06852326b6a86cf00eb366099b982ab6dd494306e88d5908641179f911561b8e9081959deec1437e4349fa35aaf26a16"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "pkg:npm/etag@1.8.1#node_modules/etag",
       "name": "etag",
       "version": "1.8.1",
@@ -7899,10 +8158,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/expo@58.0.26#node_modules/expo",
+      "bom-ref": "pkg:npm/expo@58.1.5#node_modules/expo",
       "name": "expo",
-      "version": "58.0.26",
-      "purl": "pkg:npm/expo@58.0.26",
+      "version": "58.1.5",
+      "purl": "pkg:npm/expo@58.1.5",
       "licenses": [
         {
           "license": {
@@ -7913,7 +8172,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "ea2e24aade656dc41dc66b67924277251e6c9fe0372fec4ee3976e2e1876ae776fade93f7215ff193cac4d8a33978a0bdfeb71283e77a4394977be574587fd3b"
+          "content": "bd8c4556f4ea96b56a593dac7323bd8f6587c510c8268276db7a6e17cf10dc26e14a86e5ad41c1ae7f556064fabdde618c3bdd37838b0aa93e1d9bc0dcead3f6"
         }
       ]
     },
@@ -7959,10 +8218,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/expo-file-system@58.0.14#node_modules/expo-file-system",
+      "bom-ref": "pkg:npm/expo-file-system@58.0.18#node_modules/expo-file-system",
       "name": "expo-file-system",
-      "version": "58.0.14",
-      "purl": "pkg:npm/expo-file-system@58.0.14",
+      "version": "58.0.18",
+      "purl": "pkg:npm/expo-file-system@58.0.18",
       "licenses": [
         {
           "license": {
@@ -7973,7 +8232,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "54aebb4503c399644719bbe998f63931e035525c352e2c8ab3828837c9dafeaed2964c58b8f3d1f1b896b325f54b5ffc5c01e6eb2dadc549d88c22a1f65f7795"
+          "content": "c7c80c97c4415d7c89410d4b6108f7433209130c322aebb7152cdb513790472939a818c067c05f8834f6a89a1be3998fc7988108fcc2890926c38c5e237491e1"
         }
       ]
     },
@@ -8019,10 +8278,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/expo-modules-autolinking@58.1.0#node_modules/expo-modules-autolinking",
+      "bom-ref": "pkg:npm/expo-modules-autolinking@58.1.1#node_modules/expo-modules-autolinking",
       "name": "expo-modules-autolinking",
-      "version": "58.1.0",
-      "purl": "pkg:npm/expo-modules-autolinking@58.1.0",
+      "version": "58.1.1",
+      "purl": "pkg:npm/expo-modules-autolinking@58.1.1",
       "licenses": [
         {
           "license": {
@@ -8033,7 +8292,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "2407a0912fa70b82d512028c1c09e95a1531b350581c76932679dc556d8440838dd5b573d32f3fc0482501e195fa8ab804d4b557bb3ccc2313654d21322dbc6c"
+          "content": "ba6a006791a5ce426f198cdb6f22638e41a60a49efb0e8aa808b9edb8c158ef75fc52d5375a4cfe6ef5c306ffcccfeb0fe34a1ab3fcc66f63d2f617e06e9ddab"
         }
       ]
     },
@@ -8059,10 +8318,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/expo-modules-core@58.1.0#node_modules/expo-modules-core",
+      "bom-ref": "pkg:npm/expo-modules-core@58.2.4#node_modules/expo-modules-core",
       "name": "expo-modules-core",
-      "version": "58.1.0",
-      "purl": "pkg:npm/expo-modules-core@58.1.0",
+      "version": "58.2.4",
+      "purl": "pkg:npm/expo-modules-core@58.2.4",
       "licenses": [
         {
           "license": {
@@ -8073,16 +8332,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "7971ce3f2c47903c93c545a72846ad0be1f1e2d2e83d608f779a42ca7014e1691a06f006fe5e6dff0bb98d7884e5e876091af6354e2201078f5f6cd47cd11584"
+          "content": "d0a556951a572df1b4a887ca7d51ac4838df1493e1f47a729d296ab9f8a9d94ea6f04909498cbb5bc474c3ac7b7817c8ede3cb3e4a72ad35c7dfedc9dd49fb7c"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/expo-modules-jsi@58.0.23#node_modules/expo-modules-jsi",
+      "bom-ref": "pkg:npm/expo-modules-jsi@58.0.24#node_modules/expo-modules-jsi",
       "name": "expo-modules-jsi",
-      "version": "58.0.23",
-      "purl": "pkg:npm/expo-modules-jsi@58.0.23",
+      "version": "58.0.24",
+      "purl": "pkg:npm/expo-modules-jsi@58.0.24",
       "licenses": [
         {
           "license": {
@@ -8093,7 +8352,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "7b1dc29d3f0a2ee6ec3e3506d11a442f95609a99d6c5feceb9cf965c4afc8c46c8c2a7142c45ad036b5f8466708e0ea34b7cde3708f2805d70f104acb4fec97d"
+          "content": "c6824b4ed45a092bb10212576345c99f7d69b862b4ba0ce47b502df7616c8ec435e0deb6c79e4965e63fe2a120ce298b3fbe1593a38ac82c201daad0b3f5829b"
         }
       ]
     },
@@ -8119,10 +8378,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/expo-server@58.1.0#node_modules/expo-server",
+      "bom-ref": "pkg:npm/expo-server@58.1.2#node_modules/expo-server",
       "name": "expo-server",
-      "version": "58.1.0",
-      "purl": "pkg:npm/expo-server@58.1.0",
+      "version": "58.1.2",
+      "purl": "pkg:npm/expo-server@58.1.2",
       "licenses": [
         {
           "license": {
@@ -8133,7 +8392,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "8e8ec8eae1e73f939060ac77fbb95ba5d5559ce130163dabc8391075ab94412c208761ee3149221575942157b4d6db3a0cb4687dfe54d13bfeb8d6f708cabf93"
+          "content": "b1ca62a8d01a46d5987cb22044f1023e0e6ab1c95b2d9add1b2542647ef21593d9040d63130c6cc323aaa3a70d525af491f8cbff846910d95daefc58aafac922"
         }
       ]
     },
@@ -8299,10 +8558,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/fetch-nodeshim@0.4.11#node_modules/fetch-nodeshim",
+      "bom-ref": "pkg:npm/fetch-nodeshim@0.4.12#node_modules/fetch-nodeshim",
       "name": "fetch-nodeshim",
-      "version": "0.4.11",
-      "purl": "pkg:npm/fetch-nodeshim@0.4.11",
+      "version": "0.4.12",
+      "purl": "pkg:npm/fetch-nodeshim@0.4.12",
       "licenses": [
         {
           "license": {
@@ -8313,27 +8572,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "99d2a4299b4d7cbdcf00af78d054a74e00395e1b063f62194c4e26bfa5282718b13e7b254b6a06d363b3d3a0731fcf10c03389b5745a16a001209d9985aea1d8"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/fill-range@7.1.1#node_modules/fill-range",
-      "name": "fill-range",
-      "version": "7.1.1",
-      "purl": "pkg:npm/fill-range@7.1.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "62c1a97b75872caf19622e2d583836272dde6d1cf6ad7a300f19e57786e4401d3471cff5670f405a70b48bdced0c98ad8afb50bda23d29a2f22ab73e8415b4ca"
+          "content": "0f1ae36cc7d82f1557ea3c510dec339cae4ba917ed19656df815829b3ff4ee2419e18b3038e8887259b259fcc0082f7f7ff95286706a564cbe1c1312ad5bf2d2"
         }
       ]
     },
@@ -8940,10 +9179,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/is-core-module@2.18.0#node_modules/is-core-module",
+      "bom-ref": "pkg:npm/is-core-module@2.19.0#node_modules/is-core-module",
       "name": "is-core-module",
-      "version": "2.18.0",
-      "purl": "pkg:npm/is-core-module@2.18.0",
+      "version": "2.19.0",
+      "purl": "pkg:npm/is-core-module@2.19.0",
       "licenses": [
         {
           "license": {
@@ -8954,7 +9193,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "ab26b1f5f81a28e102e2a2bc5999fb43821ca190bd442d4ed5f17145c453abfa0c324593fee5e9aa95dad76933591e34f7302dd5dad837d37d04edba5260429b"
+          "content": "f51140f2ddc3238c894661bb302fab6d4993ee94705be61d214747a9299782c8cd745351aaa5a69599bc895c6a2fa4afb865c52be3148466553daebc2946d91f"
         }
       ]
     },
@@ -8995,26 +9234,6 @@
         {
           "alg": "SHA-512",
           "content": "cf29a6e7ebbeb02b125b20fda8d69e8d5dc316f84229c94a762cd868952e1c0f3744b8dbee74ae1a775d0871afd2193e298ec130096c59e2b851e83a115e9742"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/is-number@7.0.0#node_modules/is-number",
-      "name": "is-number",
-      "version": "7.0.0",
-      "purl": "pkg:npm/is-number@7.0.0",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "e350a27e483a7bc4f2952a5db53a5e2d532abd20445734edb47bc4443ef8d7ea6767c00dbf4d34e0c44be3740a3c394af5c1af369e8d6566540656c65d8c719e"
         }
       ]
     },
@@ -9240,10 +9459,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/js-yaml@4.3.2#node_modules/js-yaml",
+      "bom-ref": "pkg:npm/js-yaml@4.3.3#node_modules/js-yaml",
       "name": "js-yaml",
-      "version": "4.3.2",
-      "purl": "pkg:npm/js-yaml@4.3.2",
+      "version": "4.3.3",
+      "purl": "pkg:npm/js-yaml@4.3.3",
       "licenses": [
         {
           "license": {
@@ -9254,7 +9473,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "48534ebd227e0e07fff409fdd38631f828129483c2908a5aa38aa8e7596979edb94c845e8dd1f7ae1478119306a0dc77fd33f73bec335ae893165e2ca9b96dcc"
+          "content": "05af2a0ac357c6f7e7189c84c5bab0b2d9f9205c2af170b61e4cd69896acb6d0f2d01fb00cf859e827f0712a5251c8230a189cf1504f406d32ba6161a1f4f4ad"
         }
       ]
     },
@@ -9771,26 +9990,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/escape-string-regexp@1.0.5#node_modules/log-symbols/node_modules/escape-string-regexp",
-      "name": "escape-string-regexp",
-      "version": "1.0.5",
-      "purl": "pkg:npm/escape-string-regexp@1.0.5",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "bdb468ac1e455105af95ad7a53c47faa06852326b6a86cf00eb366099b982ab6dd494306e88d5908641179f911561b8e9081959deec1437e4349fa35aaf26a16"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "pkg:npm/has-flag@3.0.0#node_modules/log-symbols/node_modules/has-flag",
       "name": "has-flag",
       "version": "3.0.0",
@@ -9866,26 +10065,6 @@
         {
           "alg": "SHA-512",
           "content": "2a9340450037230bfe8d3034bad51555bae1f8996baf516fd1ee7a186cc014e5cdedd93f16f89a0d6f0b1e62b9d8395c1f858fda7ea023cbcdd5a7ac045828f7"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/makeerror@1.0.12#node_modules/makeerror",
-      "name": "makeerror",
-      "version": "1.0.12",
-      "purl": "pkg:npm/makeerror@1.0.12",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "266a82bd4866b78de669d9691731b8050cc6d99de6eadbd00cd29d0a56673b755b22e749626c6c4f414d24c7a2076f894d295341349b53c41d7ac566c097262e"
         }
       ]
     },
@@ -10571,46 +10750,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/micromatch@4.0.8#node_modules/micromatch",
-      "name": "micromatch",
-      "version": "4.0.8",
-      "purl": "pkg:npm/micromatch@4.0.8",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "3d7c1f06162ed210423f0f039f413e58361beda7f77522d558a8b71c6bfce08745e13c85a02d32b3115dd06a31c3b9d2bf84ff3f3109431b18b0488508aa3604"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/picomatch@2.3.2#node_modules/micromatch/node_modules/picomatch",
-      "name": "picomatch",
-      "version": "2.3.2",
-      "purl": "pkg:npm/picomatch@2.3.2",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "57bfaf404274e99f9ce6d4b27bc4be9c751f239d71a172178c743df5c42d294910aaa3b590efca08951f657b81e3b87f60194385a8761f785d5065e7f227b4a0"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "pkg:npm/mime@1.6.0#node_modules/mime",
       "name": "mime",
       "version": "1.6.0",
@@ -10691,10 +10830,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/minimatch@11.0.9#node_modules/minimatch",
+      "bom-ref": "pkg:npm/minimatch@11.0.28#node_modules/minimatch",
       "name": "minimatch",
-      "version": "11.0.9",
-      "purl": "pkg:npm/minimatch@11.0.9",
+      "version": "11.0.28",
+      "purl": "pkg:npm/minimatch@11.0.28",
       "licenses": [
         {
           "license": {
@@ -10705,7 +10844,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "2821647f28ea7ab3654acb6396120635720a64603fe8ee15e1196167e0ecafadb548f3f0d26ce5ca913d0fd64ea0f89579f1c80fe8fbfd7b8c325a9f0ff17ad1"
+          "content": "8ed5c6fdc46b23546811b06a6db3182c0ffead7939daf15bb1ba39c16e3e6270675308501db553d3f98f81d7f04e52aada6d8c191ad62842d8fd4a2601a2f455"
         }
       ]
     },
@@ -10731,10 +10870,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/multitars@1.0.3#node_modules/multitars",
+      "bom-ref": "pkg:npm/multitars@1.0.6#node_modules/multitars",
       "name": "multitars",
-      "version": "1.0.3",
-      "purl": "pkg:npm/multitars@1.0.3",
+      "version": "1.0.6",
+      "purl": "pkg:npm/multitars@1.0.6",
       "licenses": [
         {
           "license": {
@@ -10745,7 +10884,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "e5ed9acb2f518e2c458ac0927cf2faa4e8022610d760b2f1ef7a6e6049c84f4e40eb4ab7930dead22a67a9c0a09a0e8401270bc1ab463012441d898fec148463"
+          "content": "799ff78c6ac090e53c37890945d0bbb2522e62dbff078d1da94eb0a72cbb66125ca0b2f13d9c2ce17c7c344e0aede0059915cb21e57f7097b1dfb95b79b055be"
         }
       ]
     },
@@ -10831,10 +10970,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/node-forge@1.4.3#node_modules/node-forge",
+      "bom-ref": "pkg:npm/node-forge@1.5.0#node_modules/node-forge",
       "name": "node-forge",
-      "version": "1.4.3",
-      "purl": "pkg:npm/node-forge@1.4.3",
+      "version": "1.5.0",
+      "purl": "pkg:npm/node-forge@1.5.0",
       "licenses": [
         {
           "license": {
@@ -10845,7 +10984,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "3fac337e1eadef46af995f05ad510077fdfab0e3c943e864689557d4b69aa7d27fefb9bb3347b2a330ef73c4b09c37f83fb30ff788306c0028d2b8376155d3fa"
+          "content": "b60bb83f5b197fb54ba056fa3180293131b5476c0422d04dec616d635f347e0c0eede3c61fbc88cd12bded8b118912496594f01053879f3fa7682bf3f0326031"
         }
       ]
     },
@@ -10891,10 +11030,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/noxcturnal@0.1.14#node_modules/noxcturnal",
+      "bom-ref": "pkg:npm/noxcturnal@0.2.5#node_modules/noxcturnal",
       "name": "noxcturnal",
-      "version": "0.1.14",
-      "purl": "pkg:npm/noxcturnal@0.1.14",
+      "version": "0.2.5",
+      "purl": "pkg:npm/noxcturnal@0.2.5",
       "licenses": [
         {
           "license": {
@@ -10905,7 +11044,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "758856c0255fc65c67cb3915bcfe96f975ddee52a2925d3861c90dbabf3157821e8e68180cfab6ca44afcc0db37d855a36012f9960dc78e551167dec8ebcbaf5"
+          "content": "ebc280d4827463bcfd1d9f9f9917d1031ebac5b530ea83727010c7eed45ceb69fb50ee12d85af57ecb8002cf892f7973113919daf9f86a360afeed55c260969a"
         }
       ]
     },
@@ -11186,26 +11325,6 @@
         {
           "alg": "SHA-512",
           "content": "ef67d27a784cc361d931354778203d2829a91086f35a242c8cdf811dc05b4bdbebd66b6dfaf2633dd92c20135498a016f131540cf24ae52514dd0844f4d1170f"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/escape-string-regexp@1.0.5#node_modules/ora/node_modules/escape-string-regexp",
-      "name": "escape-string-regexp",
-      "version": "1.0.5",
-      "purl": "pkg:npm/escape-string-regexp@1.0.5",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "bdb468ac1e455105af95ad7a53c47faa06852326b6a86cf00eb366099b982ab6dd494306e88d5908641179f911561b8e9081959deec1437e4349fa35aaf26a16"
         }
       ]
     },
@@ -11612,10 +11731,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/postcss@8.5.33#node_modules/postcss",
+      "bom-ref": "pkg:npm/postcss@8.5.35#node_modules/postcss",
       "name": "postcss",
-      "version": "8.5.33",
-      "purl": "pkg:npm/postcss@8.5.33",
+      "version": "8.5.35",
+      "purl": "pkg:npm/postcss@8.5.35",
       "licenses": [
         {
           "license": {
@@ -11626,7 +11745,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "4551c453dfcfa751678ebfcca4026c668003ba408a85f222d793ae9c46221a4b489182e43d5bc2d6c8a85a89460d2ed7072313c7d9bf2066eba3426cd77ce19d"
+          "content": "05c3b60084eb99c2cc4fd13a78f31e3c5d9bf3320eddb0d0af07288e7099167709d15e5c7484d2d3d4ce493ee68f5c26fe508230f9b0918517de4639cdd2e27c"
         }
       ]
     },
@@ -12132,10 +12251,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/regexpu-core@6.5.4#node_modules/regexpu-core",
+      "bom-ref": "pkg:npm/regexpu-core@6.6.0#node_modules/regexpu-core",
       "name": "regexpu-core",
-      "version": "6.5.4",
-      "purl": "pkg:npm/regexpu-core@6.5.4",
+      "version": "6.6.0",
+      "purl": "pkg:npm/regexpu-core@6.6.0",
       "licenses": [
         {
           "license": {
@@ -12146,16 +12265,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "56975a9ab67d6f0e189af3197d3037620f081d4f46baf836d5ba27be08c2e25dca7c190ea823c97ac1da933edc41e138561e33cf8af81b2ea280072727166ff6"
+          "content": "1a8758da6e34a5b1609e1475065af5b8025dd52d2b9aa791039b45c5be1dc076f76cba14ecff9c390cf2df4b6a54c918e80a863bb72b429e1fd4ec6081f4e529"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/regjsgen@0.8.0#node_modules/regjsgen",
+      "bom-ref": "pkg:npm/regjsgen@0.9.0#node_modules/regjsgen",
       "name": "regjsgen",
-      "version": "0.8.0",
-      "purl": "pkg:npm/regjsgen@0.8.0",
+      "version": "0.9.0",
+      "purl": "pkg:npm/regjsgen@0.9.0",
       "licenses": [
         {
           "license": {
@@ -12166,16 +12285,16 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "46fc2d19edddecbbd6883417790c3ca796ac65499f5351bf97a59b517787b5aed8d8f108bc14f01fa13611f99850af29c5cc4474499aa26ab2a74bd967b0bedd"
+          "content": "a702d91688d76311001c21289576c21f234ece0ffd683170749b0c2d93a8a1db28ce5e8cbc8223ef9fe0d2d1e4d32cb19aee4573ed5dbaccbf332242e15c03fe"
         }
       ]
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/regjsparser@0.14.1#node_modules/regjsparser",
+      "bom-ref": "pkg:npm/regjsparser@1.0.2#node_modules/regjsparser",
       "name": "regjsparser",
-      "version": "0.14.1",
-      "purl": "pkg:npm/regjsparser@0.14.1",
+      "version": "1.0.2",
+      "purl": "pkg:npm/regjsparser@1.0.2",
       "licenses": [
         {
           "license": {
@@ -12186,7 +12305,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "21e61ba022c6d4a04d464b2b650219d52579295599891d22905a2439c0349fadef2ef95a16f0ac7f137e7dde1a5f02f4296dd80fe072473220a3d6401dd6e577"
+          "content": "38fd6b7a10dcd40c75b3220a71d3e197b8219aac03210dd30fcb13804eae90a1be2b5676363e2dc2d290995c0d8aa8da2eb93dad04cd4a82b588c4acb3127d08"
         }
       ]
     },
@@ -12352,10 +12471,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/sax@1.6.1#node_modules/sax",
+      "bom-ref": "pkg:npm/sax@2.0.1#node_modules/sax",
       "name": "sax",
-      "version": "1.6.1",
-      "purl": "pkg:npm/sax@1.6.1",
+      "version": "2.0.1",
+      "purl": "pkg:npm/sax@2.0.1",
       "licenses": [
         {
           "license": {
@@ -12366,7 +12485,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "e36b415702d69da42f5b9cdce076d9ad3b9671c1020997c18bdd850eec2dab16ac1fe25b3c1dff14e29bd66db6d8ae364785b1bb1cf332c4ecc1fce0b52bbae1"
+          "content": "dc41854dc9947cc4abe64bfb5e4463b12006812cdae35e99425b4b6bbefb46d753def41e38ef45222b09cea7bfbbd744dff32015483db86e63ed3fab1e726bbc"
         }
       ]
     },
@@ -12793,10 +12912,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/source-map-js@1.2.4#node_modules/source-map-js",
+      "bom-ref": "pkg:npm/source-map-js@1.3.0#node_modules/source-map-js",
       "name": "source-map-js",
-      "version": "1.2.4",
-      "purl": "pkg:npm/source-map-js@1.2.4",
+      "version": "1.3.0",
+      "purl": "pkg:npm/source-map-js@1.3.0",
       "licenses": [
         {
           "license": {
@@ -12807,7 +12926,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "27b66332f1ddf4ed5f713ff9574f5059a69297605b5b1dc5e8ed3cb2975ef3635a99ff540741b145520f88d6d5b1d2a4a22cc7892a53a1da37be9d9b032f7530"
+          "content": "a5d5157c859c2b490280af37d626ea9190dc2fb23dce58e33aed134059c0f9f890eb2d4262a601ed19133871cee39146320e4ffccbe4ffee13a10ee001800be5"
         }
       ]
     },
@@ -13113,10 +13232,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/terser@5.51.2#node_modules/terser",
+      "bom-ref": "pkg:npm/terser@5.51.4#node_modules/terser",
       "name": "terser",
-      "version": "5.51.2",
-      "purl": "pkg:npm/terser@5.51.2",
+      "version": "5.51.4",
+      "purl": "pkg:npm/terser@5.51.4",
       "licenses": [
         {
           "license": {
@@ -13127,7 +13246,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "6d69e348db1c9ae23e189cdee99ba99c73fc1bf71372c245f9b5c279092793648742c81b3499cbaea887f636765b84933d55c7da60ca2915f78b03e173d0a7fd"
+          "content": "54f8b50a40ef0962c6515213a1cb4d046f8d7476d25f038f8c7267437a5d0745e49da95d9c8efac1290014e1b157665d93338fe5dea0a50e5ce7c5ef0e0851bf"
         }
       ]
     },
@@ -13188,46 +13307,6 @@
         {
           "alg": "SHA-512",
           "content": "c1747f758a5ca8a99f5a911d66388a24ec023459dd0f40cc9eb5bf7188d51adb449017d581c2c51e836b963e3b9a339589cf72c8dbbae5a96c805e0d4324dada"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/tmpl@1.0.5#node_modules/tmpl",
-      "name": "tmpl",
-      "version": "1.0.5",
-      "purl": "pkg:npm/tmpl@1.0.5",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-3-Clause"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "ddfd2e384010c08a86b965b6315cd883c7d5fd036773f229b89346f37eeb2ee73301a2d51ec9561d9423e081a2125e47b379246e1c0bf406fb1ebb26ba3f929b"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "pkg:npm/to-regex-range@5.0.1#node_modules/to-regex-range",
-      "name": "to-regex-range",
-      "version": "5.0.1",
-      "purl": "pkg:npm/to-regex-range@5.0.1",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "eb93fb8b3e97e7212bd5cc1c82f4316db230ed493780ecb974876d678ac3bde2ea86b7493fe2e2fc7c7ab722b43446fed860b29de08c2621aaac00c248d93cb1"
         }
       ]
     },
@@ -13616,26 +13695,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/walker@1.0.8#node_modules/walker",
-      "name": "walker",
-      "version": "1.0.8",
-      "purl": "pkg:npm/walker@1.0.8",
-      "licenses": [
-        {
-          "license": {
-            "id": "Apache-2.0"
-          }
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "b6cffc13c9796fb918d2f9562dec0e9035cc98f74b7155781a63902f2c6e4acc0826cc1e78566d02c305ee4d4db33cfe4d8050ae56119b33a7af7f7ccb525e99"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "pkg:npm/wcwidth@1.0.1#node_modules/wcwidth",
       "name": "wcwidth",
       "version": "1.0.1",
@@ -13796,10 +13855,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "pkg:npm/ws@8.23.0#node_modules/ws",
+      "bom-ref": "pkg:npm/ws@8.23.4#node_modules/ws",
       "name": "ws",
-      "version": "8.23.0",
-      "purl": "pkg:npm/ws@8.23.0",
+      "version": "8.23.4",
+      "purl": "pkg:npm/ws@8.23.4",
       "licenses": [
         {
           "license": {
@@ -13810,7 +13869,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "c029265fc40c3ab2a380ef075b65b20db4d219eaa4a1cc600f34bd891efdac401ec6dcbaff6ab38a5c77020f13a9ff72928a778ab2ca95ed0cb559f9aa3567a1"
+          "content": "7c2bc15bde74b023d0771b7d867c4cbc135f12ea155feca85f8ec07c557596b3641f65156b9d5e93d338e0c6cd62a27cc8be9a901dc935dcd26068de0efdc333"
         }
       ]
     },

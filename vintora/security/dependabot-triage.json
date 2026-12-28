@@ -38,15 +38,24 @@
       "productionScopedCritical": 0,
       "productionScopedHigh": 0
     },
-    "hostedVerification": {
-      "status": "verified",
+    "lastVerifiedRescan": {
       "verifiedOn": "2026-11-25",
       "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/dependabot",
       "hostedOpenAlerts": 0,
       "hostedCritical": 0,
       "hostedHigh": 0,
       "hostedMedium": 0,
-      "note": "Hosted Dependabot reports zero open alerts after the remediation commit was pushed and rescanned."
+      "note": "Historical zero-alert verification after the 2026-11-25 remediation; superseded by the 2026-12-28 advisory drift below."
+    },
+    "hostedVerification": {
+      "status": "pending-rescan",
+      "verifiedOn": "2026-12-28",
+      "evidenceRef": null,
+      "hostedOpenAlerts": null,
+      "hostedCritical": null,
+      "hostedHigh": null,
+      "hostedMedium": null,
+      "note": "Newly published advisories in the non-production mobile shell require a post-remediation hosted rescan; see remediation.drift."
     },
     "upgrades": [
       {
@@ -83,7 +92,41 @@
         "to": "11.0.9",
         "advisory": "GHSA-g3hv-75wg-m249"
       }
-    ]
+    ],
+    "drift": {
+      "verifiedOn": "2026-12-28",
+      "owner": "Platform Security",
+      "hostedDependabot": {
+        "openAlerts": 5,
+        "bySeverity": { "critical": 0, "high": 2, "medium": 1, "low": 2 },
+        "packages": ["cross-spawn", "terser", "minimatch", "node-forge"]
+      },
+      "hostedCodeScanning": {
+        "openAlerts": 34,
+        "bySeverity": { "critical": 1, "high": 24, "medium": 7, "low": 2 },
+        "tool": "Trivy",
+        "note": "Critical cross-spawn advisory GHSA-w3gc-668g-rf8f plus expanded npm findings in the non-production mobile shell; these are dependency findings, not base-image findings."
+      },
+      "localRemediation": {
+        "fullAudit": { "total": 0, "critical": 0, "high": 0, "moderate": 0, "low": 0 },
+        "scopedAudit": { "total": 0, "critical": 0, "high": 0, "moderate": 0, "low": 0 },
+        "expo": "58.1.5",
+        "overrides": {
+          "@expo/fingerprint": { "minimatch": "11.0.28" },
+          "cross-spawn": "7.1.2",
+          "node-forge": "1.5.0",
+          "terser": "5.51.4"
+        }
+      },
+      "decision": "remediated-locally-pending-hosted-rescan",
+      "hostedVerification": {
+        "status": "pending-rescan",
+        "evidenceRef": null,
+        "hostedOpenAlerts": null,
+        "hostedCritical": null,
+        "note": "Push the remediated lockfile and refreshed base image, then record the hosted Dependabot and code-scanning rescan before claiming closure; no critical exception or waiver is claimed."
+      }
+    }
   },
   "groups": [
     {
@@ -120,10 +163,12 @@
     "Green Phase 1 CI proves the scoped gate only and does not itself clear hosted Dependabot alerts.",
     "Hosted alert closure requires a post-remediation rescan recorded in remediation.hostedVerification.",
     "All web/mobile shell advisories must remain at zero before those surfaces are promoted.",
+    "Newly published dependency advisories are recorded as open gaps and are never waived; closure requires pinned upgrades and a hosted rescan.",
     "promotionAllowed remains false and the verdict remains NO-GO."
   ],
   "evidenceGaps": [
     "No signed release, penetration test or production security evidence is attached by this dependency remediation.",
-    "No evidence claims that web/mobile shells are used by a live or production surface."
+    "No evidence claims that web/mobile shells are used by a live or production surface.",
+    "The 2026-12-28 cross-spawn critical and related npm advisories are remediated locally but await hosted Dependabot and code-scanning rescan evidence; no waiver is claimed."
   ]
 }

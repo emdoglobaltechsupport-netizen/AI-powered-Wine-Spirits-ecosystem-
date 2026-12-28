@@ -89,6 +89,25 @@ const minimatchOverride = (remediation.overrides ?? []).find((item) => item.pare
 if (minimatchOverride?.to !== '11.0.9') {
   fail('remediation must record the @expo/fingerprint minimatch 11.0.9 override');
 }
+const drift = remediation.drift;
+if (drift) {
+  if (drift.hostedVerification?.status !== 'pending-rescan' || drift.hostedVerification?.evidenceRef !== null) {
+    fail('recorded advisory drift must remain pending a hosted rescan with a null evidenceRef');
+  }
+  const pkg = JSON.parse(read('package.json'));
+  const mobile = JSON.parse(read('apps/mobile/package.json'));
+  const expected = drift.localRemediation?.overrides ?? {};
+  for (const [name, version] of Object.entries(expected)) {
+    const actual = name === '@expo/fingerprint'
+      ? pkg.overrides?.['@expo/fingerprint']?.minimatch
+      : pkg.overrides?.[name];
+    const expectedVersion = name === '@expo/fingerprint' ? version?.minimatch : version;
+    if (actual !== expectedVersion) fail(`package.json override for ${name} must match drift remediation ${expectedVersion}`);
+  }
+  if (mobile.dependencies?.expo !== `~${drift.localRemediation?.expo}`) {
+    fail('apps/mobile/package.json expo pin must match drift remediation');
+  }
+}
 
 const groups = triage.groups ?? [];
 const production = groups.find((group) => group.id === 'production-gate');
