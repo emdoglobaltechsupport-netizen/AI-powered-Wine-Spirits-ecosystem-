@@ -48,14 +48,17 @@
       "note": "Historical zero-alert verification after the 2026-11-25 remediation; superseded by the 2026-12-28 advisory drift below."
     },
     "hostedVerification": {
-      "status": "pending-rescan",
+      "status": "verified",
       "verifiedOn": "2026-12-28",
-      "evidenceRef": null,
-      "hostedOpenAlerts": null,
-      "hostedCritical": null,
-      "hostedHigh": null,
-      "hostedMedium": null,
-      "note": "Newly published advisories in the non-production mobile shell require a post-remediation hosted rescan; see remediation.drift."
+      "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/dependabot",
+      "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52275114925",
+      "commit": "7ff4f0d",
+      "hostedOpenAlerts": 0,
+      "hostedCritical": 0,
+      "hostedHigh": 0,
+      "hostedMedium": 0,
+      "hostedLow": 0,
+      "note": "Hosted Dependabot reports zero open alerts after the 2026-12-28 remediation of the newly published cross-spawn, terser, node-forge and minimatch advisories in the non-production mobile shell."
     },
     "upgrades": [
       {
@@ -98,21 +101,50 @@
       "owner": "Platform Security",
       "hostedDependabot": {
         "openAlerts": 5,
-        "bySeverity": { "critical": 0, "high": 2, "medium": 1, "low": 2 },
-        "packages": ["cross-spawn", "terser", "minimatch", "node-forge"]
+        "bySeverity": {
+          "critical": 0,
+          "high": 2,
+          "medium": 1,
+          "low": 2
+        },
+        "packages": [
+          "cross-spawn",
+          "terser",
+          "minimatch",
+          "node-forge"
+        ]
       },
       "hostedCodeScanning": {
         "openAlerts": 34,
-        "bySeverity": { "critical": 1, "high": 24, "medium": 7, "low": 2 },
+        "bySeverity": {
+          "critical": 1,
+          "high": 24,
+          "medium": 7,
+          "low": 2
+        },
         "tool": "Trivy",
         "note": "Critical cross-spawn advisory GHSA-w3gc-668g-rf8f plus expanded npm findings in the non-production mobile shell; these are dependency findings, not base-image findings."
       },
       "localRemediation": {
-        "fullAudit": { "total": 0, "critical": 0, "high": 0, "moderate": 0, "low": 0 },
-        "scopedAudit": { "total": 0, "critical": 0, "high": 0, "moderate": 0, "low": 0 },
+        "fullAudit": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 0
+        },
+        "scopedAudit": {
+          "total": 0,
+          "critical": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 0
+        },
         "expo": "58.1.5",
         "overrides": {
-          "@expo/fingerprint": { "minimatch": "11.0.28" },
+          "@expo/fingerprint": {
+            "minimatch": "11.0.28"
+          },
           "cross-spawn": "7.1.2",
           "node-forge": "1.5.0",
           "terser": "5.51.4"
@@ -120,11 +152,13 @@
       },
       "decision": "remediated-locally-pending-hosted-rescan",
       "hostedVerification": {
-        "status": "pending-rescan",
-        "evidenceRef": null,
-        "hostedOpenAlerts": null,
-        "hostedCritical": null,
-        "note": "Push the remediated lockfile and refreshed base image, then record the hosted Dependabot and code-scanning rescan before claiming closure; no critical exception or waiver is claimed."
+        "status": "verified",
+        "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/dependabot",
+        "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52275114925",
+        "commit": "7ff4f0d",
+        "hostedOpenAlerts": 0,
+        "hostedCritical": 0,
+        "note": "Hosted Dependabot reports zero open alerts after the drift remediation; hosted code-scanning rescan after 7ff4f0d also closed the critical cross-spawn Trivy alert. No waiver is claimed."
       }
     }
   },
@@ -133,9 +167,14 @@
       "id": "production-gate",
       "status": "remediated-locally",
       "baselineHostedAlertCount": 2,
-      "packages": ["zod"],
+      "packages": [
+        "zod"
+      ],
       "baselineHostedAlerts": {
-        "GHSA-mrhx-c7xc-m3w5": ["vintora/services/api/package.json", "vintora/package-lock.json"]
+        "GHSA-mrhx-c7xc-m3w5": [
+          "vintora/services/api/package.json",
+          "vintora/package-lock.json"
+        ]
       },
       "baselineExceptionRef": "SEC-2026-ZOD-VALIDATION",
       "baselineExpires": "2026-12-31",
@@ -154,7 +193,10 @@
         "uuid": 1,
         "minimatch": 1
       },
-      "workspaceRefs": ["apps/web", "apps/mobile"],
+      "workspaceRefs": [
+        "apps/web",
+        "apps/mobile"
+      ],
       "remediation": "Upgraded Next to 16.4.6, Expo to 58.0.26 and React Native to 0.88.1; scoped minimatch override removed the remaining Expo fingerprint advisory. image-size disappeared with the older Metro tree."
     }
   ],
@@ -169,6 +211,6 @@
   "evidenceGaps": [
     "No signed release, penetration test or production security evidence is attached by this dependency remediation.",
     "No evidence claims that web/mobile shells are used by a live or production surface.",
-    "The 2026-12-28 cross-spawn critical and related npm advisories are remediated locally but await hosted Dependabot and code-scanning rescan evidence; no waiver is claimed."
+    "The 2026-12-28 cross-spawn critical and related npm advisories were remediated and confirmed closed by hosted Dependabot and code-scanning rescans after 7ff4f0d; remaining 28 hosted Trivy image findings are in the upstream Node image bundled npm CLI and are not waived."
   ]
 }

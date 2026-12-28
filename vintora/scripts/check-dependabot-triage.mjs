@@ -91,8 +91,20 @@ if (minimatchOverride?.to !== '11.0.9') {
 }
 const drift = remediation.drift;
 if (drift) {
-  if (drift.hostedVerification?.status !== 'pending-rescan' || drift.hostedVerification?.evidenceRef !== null) {
-    fail('recorded advisory drift must remain pending a hosted rescan with a null evidenceRef');
+  const driftHosted = drift.hostedVerification ?? {};
+  if (!['pending-rescan', 'verified'].includes(driftHosted.status)) {
+    fail('recorded advisory drift hostedVerification.status must be pending-rescan or verified');
+  }
+  if (driftHosted.status === 'pending-rescan' && driftHosted.evidenceRef !== null) {
+    fail('pending advisory drift verification must have a null evidenceRef');
+  }
+  if (driftHosted.status === 'verified') {
+    if (typeof driftHosted.evidenceRef !== 'string' || !driftHosted.evidenceRef.startsWith('https://github.com/')) {
+      fail('verified advisory drift requires a GitHub evidence URL');
+    }
+    if ((driftHosted.hostedOpenAlerts ?? -1) !== 0 || (driftHosted.hostedCritical ?? -1) !== 0) {
+      fail('verified advisory drift must record zero open hosted and zero critical alerts');
+    }
   }
   const pkg = JSON.parse(read('package.json'));
   const mobile = JSON.parse(read('apps/mobile/package.json'));

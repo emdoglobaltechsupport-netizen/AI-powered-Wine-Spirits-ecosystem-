@@ -36,11 +36,26 @@
       "trivy-iac": 1
     },
     "criticalImageAdvisories": [
-      { "id": "CVE-2026-33845", "package": "libgnutls30" },
-      { "id": "CVE-2026-42010", "package": "libgnutls30" },
-      { "id": "CVE-2026-13221", "package": "perl-base" },
-      { "id": "CVE-2026-42496", "package": "perl-archive-tar" },
-      { "id": "CVE-2026-8376", "package": "perl-base" }
+      {
+        "id": "CVE-2026-33845",
+        "package": "libgnutls30"
+      },
+      {
+        "id": "CVE-2026-42010",
+        "package": "libgnutls30"
+      },
+      {
+        "id": "CVE-2026-13221",
+        "package": "perl-base"
+      },
+      {
+        "id": "CVE-2026-42496",
+        "package": "perl-archive-tar"
+      },
+      {
+        "id": "CVE-2026-8376",
+        "package": "perl-base"
+      }
     ],
     "codeqlRules": {
       "js/missing-rate-limiting": 22,
@@ -230,35 +245,50 @@
         "verifiedOn": "2026-11-25",
         "commit": "a0bac80",
         "hostedOpenAlerts": 33,
-        "byTool": { "CodeQL": 13, "Trivy": 20 },
+        "byTool": {
+          "CodeQL": 13,
+          "Trivy": 20
+        },
         "note": "All 22 js/missing-rate-limiting alerts were closed."
       },
       {
         "verifiedOn": "2026-11-25",
         "commit": "58c758b",
         "hostedOpenAlerts": 27,
-        "byTool": { "CodeQL": 7, "Trivy": 20 },
+        "byTool": {
+          "CodeQL": 7,
+          "Trivy": 20
+        },
         "note": "All six js/clear-text-logging alerts were closed."
       },
       {
         "verifiedOn": "2026-11-25",
         "commit": "648cef6",
         "hostedOpenAlerts": 22,
-        "byTool": { "CodeQL": 2, "Trivy": 20 },
+        "byTool": {
+          "CodeQL": 2,
+          "Trivy": 20
+        },
         "note": "All five js/path-injection alerts were closed; two js/xss-through-dom alerts remained and were addressed by escaping confirmation item counts."
       },
       {
         "verifiedOn": "2026-11-25",
         "commit": "7185294",
         "hostedOpenAlerts": 20,
-        "byTool": { "CodeQL": 0, "Trivy": 20 },
+        "byTool": {
+          "CodeQL": 0,
+          "Trivy": 20
+        },
         "note": "Final CodeQL closure rescan: zero open CodeQL alerts and 20 Trivy image findings."
       },
       {
         "verifiedOn": "2026-11-25",
         "commit": "3cd44e2",
         "hostedOpenAlerts": 20,
-        "byTool": { "CodeQL": 0, "Trivy": 20 },
+        "byTool": {
+          "CodeQL": 0,
+          "Trivy": 20
+        },
         "note": "Static preview age-verification fix; alert counts unchanged from 7185294."
       }
     ],
@@ -267,21 +297,45 @@
       "owner": "Platform Security",
       "advisory": "cross-spawn (GHSA-w3gc-668g-rf8f) plus terser, node-forge and minimatch",
       "hostedOpenAlerts": 34,
-      "hostedBySeverity": { "critical": 1, "high": 24, "medium": 7, "low": 2 },
+      "hostedBySeverity": {
+        "critical": 1,
+        "high": 24,
+        "medium": 7,
+        "low": 2
+      },
       "tool": "Trivy",
       "decision": "remediated-locally-pending-hosted-rescan",
-      "note": "Published npm advisories in the non-production mobile shell raised hosted Trivy findings from 22 to 34, including one critical cross-spawn advisory. Local full and scoped npm audits are zero after pinning cross-spawn 7.1.2, node-forge 1.5.0, terser 5.51.4, @expo/fingerprint minimatch 11.0.28 and expo 58.1.5. Hosted rescan evidence is still required; no critical exception or waiver is claimed."
+      "note": "Published npm advisories in the non-production mobile shell raised hosted Trivy findings from 22 to 34, including one critical cross-spawn advisory. Local full and scoped npm audits are zero after pinning cross-spawn 7.1.2, node-forge 1.5.0, terser 5.51.4, @expo/fingerprint minimatch 11.0.28 and expo 58.1.5. Hosted rescan evidence is still required; no critical exception or waiver is claimed.",
+      "hostedVerification": {
+        "status": "verified",
+        "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/code-scanning",
+        "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52275114925",
+        "commit": "7ff4f0d",
+        "hostedOpenAlerts": 28,
+        "hostedCritical": 0,
+        "note": "Hosted Trivy rescan after 7ff4f0d closed both CVE-2026-135901/DSA-6661-1 shadow alerts and the critical cross-spawn GHSA-w3gc-668g-rf8f advisory. The remaining 28 open Trivy alerts (22 high, 6 medium) are all in /usr/local/lib/node_modules/npm/node_modules of the pinned Node image (tar, node-tar, glob, minimatch, postcss-selector-parser); CodeQL reports zero open alerts. No advisory is waived; this is Phase 1 gate-parity evidence only."
+      }
     },
     "hostedVerification": {
-      "status": "pending-rescan",
-      "evidenceRef": null,
-      "workflowRunRef": null,
-      "commit": null,
-      "hostedOpenAlerts": null,
-      "byTool": null,
-      "bySeverity": null,
-      "byCategory": null,
-      "note": "Base image digest refreshed on 2026-12-28 for CVE-2026-135901/DSA-6661-1 and new npm dependency advisories remediated locally. Hosted open count reached 34 (1 critical, 24 high, 7 medium, 2 low) after the digest push due to dependency drift; awaiting post-remediation Trivy rescan. No closure or critical waiver is recorded."
+      "status": "verified",
+      "commit": "7ff4f0d",
+      "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/code-scanning",
+      "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52275114925",
+      "hostedOpenAlerts": 28,
+      "byTool": {
+        "CodeQL": 0,
+        "Trivy": 28
+      },
+      "bySeverity": {
+        "critical": 0,
+        "high": 22,
+        "medium": 6,
+        "low": 0
+      },
+      "byCategory": {
+        "trivy-image": 28
+      },
+      "note": "The hosted CodeQL analysis after 7ff4f0d reports zero open CodeQL alerts. Trivy reports 28 image findings with zero critical: all 28 are inside the bundled npm CLI shipped by the digest-pinned node:24-trixie-slim base image (tar 7.5.22, node-tar, glob 13.0.6, minimatch 10.2.5, postcss-selector-parser 7.1.6), not in the repository lockfile or installed workspace packages. Both CVE-2026-135901/DSA-6661-1 shadow alerts and critical cross-spawn GHSA-w3gc-668g-rf8f closed on rescan after refreshing the base image and pinning the npm dependency fixes. Hosted Dependabot reports zero open alerts. No advisory is waived; this is Phase 1 gate-parity evidence only, not production security or launch approval."
     }
   },
   "blockingRules": [
@@ -296,6 +350,6 @@
     "Local container build and startup remain unverified; the base image was scanned by digest only.",
     "No distributed rate limiter, production asset pipeline, structured log redaction or centralised audit sink is attached.",
     "No signed release, penetration test or production security evidence is attached by this triage.",
-    "The refreshed base-image digest and remediated npm pins must be rescanned by hosted Trivy and the result recorded before claiming CVE-2026-135901 or cross-spawn closure; no waiver is claimed."
+    "The 28 remaining hosted Trivy image findings (22 high, 6 medium) are inside the bundled npm CLI of the digest-pinned upstream Node base image; no critical advisory remains, no waiver is claimed, and an upstream base image or runtime image hardening change is required before these can be closed."
   ]
 }
