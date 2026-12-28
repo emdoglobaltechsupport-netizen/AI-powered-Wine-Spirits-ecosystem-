@@ -86,6 +86,12 @@ export const api = {
   async adminCoverage() {
     return request('/admin/coverage');
   },
+
+  async adminDashboard() {
+    const sections = ['overview', 'users', 'sellers', 'orders', 'logistics', 'payments', 'campaigns', 'ai', 'cases', 'access'];
+    const entries = await Promise.all(sections.map(async (section) => [section, await this.admin(section)]));
+    return Object.fromEntries(entries);
+  },
 };
 
 export default api;

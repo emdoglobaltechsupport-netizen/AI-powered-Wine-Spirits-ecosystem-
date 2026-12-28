@@ -37,19 +37,23 @@ import { AFRICA_MARKETPLACE } from '../africa-snapshot.js';
   function viewHome() {
     var trending = state.products.slice(0, 3);
     var curated = [state.products[5], state.products[2], state.products[7], state.products[9]];
-    return '<section class="hero">' +
+    return '<section class="hero luxury-hero">' +
+        '<div class="hero-orbit hero-orbit-one" aria-hidden="true"></div><div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>' +
         '<div class="hero-copy">' +
-          '<p class="eyebrow">AI-NATIVE WINE &amp; SPIRITS</p>' +
+          '<p class="eyebrow">PRIVATE CELLAR · INTELLIGENTLY CURATED</p>' +
           '<h1>' + t('yourPalate') + '</h1>' +
           '<p>' + t('heroSub') + '</p>' +
           '<div class="hero-actions">' +
             '<button class="btn btn-gold" data-view="sommelier">' + t('findWine') + ' →</button>' +
             '<button class="btn btn-ghost" data-view="club">Explore ' + t('club') + '</button>' +
           '</div>' +
-          '<p class="fine-print" style="margin-top:20px;color:#D9C9B6">Illustrative catalogue · target scale: 10M+ SKUs across 200+ markets</p>' +
+          '<div class="hero-proof"><span>✦ Personal taste profile</span><span>◇ Provenance-led discovery</span><span>◌ Responsible by design</span></div>' +
+          '<p class="hero-fine-print">Illustrative catalogue · target scale: 10M+ SKUs across 200+ markets</p>' +
         '</div>' +
-        '<div class="hero-visual">' + bottleHTML(state.products[1]) + bottleHTML(state.products[0]) + bottleHTML(state.products[6]) + '</div>' +
+        '<div class="hero-visual"><div class="hero-curation-card"><small>TONIGHT’S POUR</small><strong>' + esc(state.products[1].name) + '</strong><span>' + esc(state.products[1].region) + ' · ' + money(state.products[1].price) + '</span></div>' + bottleHTML(state.products[1]) + bottleHTML(state.products[0]) + bottleHTML(state.products[6]) + '</div>' +
       '</section>' +
+
+      '<section class="luxury-intro"><p class="eyebrow">ONE CELLAR, YOUR POINT OF VIEW</p><h2>Discovery with the discernment of a private sommelier.</h2><p>Explore bottles through flavour, occasion and provenance—not endless filters. Every experience stays transparent about what is illustrative in this prototype.</p></section>' +
 
       '<section class="section">' +
         sectionHead(t('shopByMood'), 'One tap hands the context to your Sommelier.', 'Open Sommelier', 'sommelier') +

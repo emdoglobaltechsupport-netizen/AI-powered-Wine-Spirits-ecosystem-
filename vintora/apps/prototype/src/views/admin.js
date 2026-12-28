@@ -40,13 +40,14 @@ function adminContextBar(module) {
   var dataLabel = coverage && coverage.summary
     ? coverage.summary.dbBacked + ' / ' + coverage.summary.modules + ' DB'
     : 'Local simulation';
+  var live = adminState.liveConnectedAt ? 'Live prototype API · synced' : 'Local simulation';
   return '<div class="admin-context-bar">' +
     '<span class="admin-context-chip"><small>ENV</small><strong>' + esc(adminState.environment) + '</strong></span>' +
     '<span class="admin-context-chip"><small>TENANT</small><strong>' + esc(adminState.tenant) + '</strong></span>' +
     '<span class="admin-context-chip"><small>MARKET</small><strong>' + esc(adminState.market === 'All' ? 'All markets' : adminState.market) + '</strong></span>' +
     '<span class="admin-context-chip"><small>WINDOW</small><strong>' + esc(adminState.range) + '</strong></span>' +
     '<span class="admin-context-chip"><small>ACTOR</small><strong>' + esc(adminState.actor) + '</strong></span>' +
-    '<span class="admin-context-chip"><small>DATA</small><strong>' + esc(dataLabel) + '</strong></span>' +
+    '<span class="admin-context-chip"><small>DATA</small><strong>' + esc(adminState.liveConnectedAt ? live : dataLabel) + '</strong></span>' +
     '<span class="admin-context-chip"><small>SESSION</small><strong id="admin-timer">' + adminFmt(adminState.seconds) + '</strong></span>' +
     '</div>';
 }

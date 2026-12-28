@@ -51,7 +51,10 @@ import { viewAdmin, adminState, adminFmt, adminApplyFilters, adminCommandHTML, a
     if (view === 'confirmation' && !state.ageVerified) { render(); return; }
     state.view = view;
     render();
+    document.title = (view === 'home' ? 'Vintora — The World\'s Cellar, Intelligent' : 'Vintora — ' + view.charAt(0).toUpperCase() + view.slice(1));
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    var main = $('#view');
+    if (main) main.focus({ preventScroll: true });
   }
 
   function applyI18n() {
@@ -75,6 +78,8 @@ import { viewAdmin, adminState, adminFmt, adminApplyFilters, adminCommandHTML, a
   }
 
   function startApp() {
+    var loader = $('#app-loader');
+    if (loader) loader.hidden = true;
     $('#age-gate').hidden = true;
     $('#topbar').hidden = false;
     $('#mobile-tabs').hidden = false;
@@ -87,6 +92,8 @@ import { viewAdmin, adminState, adminFmt, adminApplyFilters, adminCommandHTML, a
   function initAgeGate() {
     var gate = $('#age-gate');
     if (state.ageVerified) { startApp(); return; }
+    var loader = $('#app-loader');
+    if (loader) loader.hidden = true;
     gate.hidden = false;
     $('#age-enter').addEventListener('click', function () {
       var dob = $('#age-dob').value;
@@ -310,6 +317,13 @@ import { viewAdmin, adminState, adminFmt, adminApplyFilters, adminCommandHTML, a
       .then(function (coverage) {
         if (!coverage || !Array.isArray(coverage.modules)) return;
         adminState.coverage = coverage;
+        if (state.view === 'admin') render();
+        return api.adminDashboard().catch(function () { return null; });
+      })
+      .then(function (dashboard) {
+        if (!dashboard) return;
+        adminState.live = dashboard;
+        adminState.liveConnectedAt = new Date().toISOString();
         if (state.view === 'admin') render();
       })
       .catch(function () { /* bundled catalogue remains the offline fallback */ });
