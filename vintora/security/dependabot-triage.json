@@ -51,8 +51,8 @@
       "status": "verified",
       "verifiedOn": "2026-12-28",
       "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/dependabot",
-      "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52275114925",
-      "commit": "7ff4f0d",
+      "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52292733662",
+      "commit": "61d2520",
       "hostedOpenAlerts": 0,
       "hostedCritical": 0,
       "hostedHigh": 0,
@@ -154,8 +154,8 @@
       "hostedVerification": {
         "status": "verified",
         "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/dependabot",
-        "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52275114925",
-        "commit": "7ff4f0d",
+        "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52292733662",
+        "commit": "61d2520",
         "hostedOpenAlerts": 0,
         "hostedCritical": 0,
         "note": "Hosted Dependabot reports zero open alerts after the drift remediation; hosted code-scanning rescan after 7ff4f0d also closed the critical cross-spawn Trivy alert. No waiver is claimed."
@@ -211,6 +211,6 @@
   "evidenceGaps": [
     "No signed release, penetration test or production security evidence is attached by this dependency remediation.",
     "No evidence claims that web/mobile shells are used by a live or production surface.",
-    "The 2026-12-28 cross-spawn critical and related npm advisories were remediated and confirmed closed by hosted Dependabot and code-scanning rescans after 7ff4f0d; remaining 28 hosted Trivy image findings are in the upstream Node image bundled npm CLI and are not waived."
+    "Hosted Dependabot and code-scanning rescans after 61d2520 report zero open alerts with no dismissals or waivers; remaining gaps are production security, signed release and launch evidence, so the verdict remains NO-GO."
   ]
 }

@@ -150,6 +150,10 @@
       {
         "file": "services/api/src/db/seed-dev-cli.ts",
         "change": "Seed failure output no longer interpolates an env-derived database error."
+      },
+      {
+        "file": "Dockerfile",
+        "change": "Removed the unused global npm CLI bundled in the upstream Node base image after npm ci and switched the runtime CMD to node + tsx directly, eliminating image findings in /usr/local/lib/node_modules/npm/node_modules."
       }
     ],
     "dispositions": [
@@ -309,33 +313,33 @@
       "hostedVerification": {
         "status": "verified",
         "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/code-scanning",
-        "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52275114925",
-        "commit": "7ff4f0d",
-        "hostedOpenAlerts": 28,
+        "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52292733662",
+        "commit": "61d2520",
+        "hostedOpenAlerts": 0,
         "hostedCritical": 0,
-        "note": "Hosted Trivy rescan after 7ff4f0d closed both CVE-2026-135901/DSA-6661-1 shadow alerts and the critical cross-spawn GHSA-w3gc-668g-rf8f advisory. The remaining 28 open Trivy alerts (22 high, 6 medium) are all in /usr/local/lib/node_modules/npm/node_modules of the pinned Node image (tar, node-tar, glob, minimatch, postcss-selector-parser); CodeQL reports zero open alerts. No advisory is waived; this is Phase 1 gate-parity evidence only."
+        "note": "Hosted Trivy rescan after 61d2520 reports zero open alerts. Removing the unused bundled npm CLI from the runtime image closed the final 28 upstream tar/node-tar/glob/minimatch/postcss-selector-parser findings in /usr/local/lib/node_modules/npm/node_modules, after CVE-2026-135901/DSA-6661-1 and cross-spawn GHSA-w3gc-668g-rf8f were closed on 7ff4f0d. No advisory was dismissed or waived; all 232 historical alerts are in the fixed state."
       }
     },
     "hostedVerification": {
       "status": "verified",
-      "commit": "7ff4f0d",
+      "commit": "61d2520",
       "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/security/code-scanning",
-      "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52275114925",
-      "hostedOpenAlerts": 28,
+      "workflowRunRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/52292733662",
+      "hostedOpenAlerts": 0,
       "byTool": {
         "CodeQL": 0,
-        "Trivy": 28
+        "Trivy": 0
       },
       "bySeverity": {
         "critical": 0,
-        "high": 22,
-        "medium": 6,
+        "high": 0,
+        "medium": 0,
         "low": 0
       },
       "byCategory": {
-        "trivy-image": 28
+        "trivy-image": 0
       },
-      "note": "The hosted CodeQL analysis after 7ff4f0d reports zero open CodeQL alerts. Trivy reports 28 image findings with zero critical: all 28 are inside the bundled npm CLI shipped by the digest-pinned node:24-trixie-slim base image (tar 7.5.22, node-tar, glob 13.0.6, minimatch 10.2.5, postcss-selector-parser 7.1.6), not in the repository lockfile or installed workspace packages. Both CVE-2026-135901/DSA-6661-1 shadow alerts and critical cross-spawn GHSA-w3gc-668g-rf8f closed on rescan after refreshing the base image and pinning the npm dependency fixes. Hosted Dependabot reports zero open alerts. No advisory is waived; this is Phase 1 gate-parity evidence only, not production security or launch approval."
+      "note": "The hosted rescan after 61d2520 reports zero open CodeQL and zero open Trivy image or IaC findings (232 historical alerts fixed, none dismissed or waived). Code inspection and local host-PostgreSQL startup of the exact runtime CMD returned health 200 with prototype mode and simulated adapters. This is Phase 1 gate-parity evidence only, not production security, compliance or launch approval."
     }
   },
   "blockingRules": [
@@ -350,6 +354,6 @@
     "Local container build and startup remain unverified; the base image was scanned by digest only.",
     "No distributed rate limiter, production asset pipeline, structured log redaction or centralised audit sink is attached.",
     "No signed release, penetration test or production security evidence is attached by this triage.",
-    "The 28 remaining hosted Trivy image findings (22 high, 6 medium) are inside the bundled npm CLI of the digest-pinned upstream Node base image; no critical advisory remains, no waiver is claimed, and an upstream base image or runtime image hardening change is required before these can be closed."
+    "Hosted zero-alert code-scanning evidence is Phase 1 gate parity only; no signed release, penetration test, production hardening review or runtime container startup evidence from Docker Desktop is attached, and the verdict remains NO-GO."
   ]
 }
