@@ -1,15 +1,10 @@
 import type { Request, Response, NextFunction } from 'express';
+import { safeLogPath } from '../lib/log-redaction.js';
 
 const MUTATING = new Set(['POST', 'PUT', 'PATCH', 'DELETE']);
 
-function safePath(req: Request): string {
-  return (req.originalUrl.split('?')[0] ?? '')
-    .replace(/\/[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}/gi, '/:id')
-    .replace(/\/(sku|case|RFQ|VNT)-[A-Za-z0-9_-]+/gi, '/$1-:code');
-}
-
 function actionFor(req: Request): string {
-  return `${req.method.toLowerCase()}:${safePath(req)}`;
+  return `${req.method.toLowerCase()}:${safeLogPath(req.originalUrl)}`;
 }
 
 /**
@@ -38,7 +33,7 @@ export function auditRequests(req: Request, res: Response, next: NextFunction): 
       roles: req.auth?.roles ?? [],
       source: 'api',
       method: req.method,
-      path: safePath(req),
+      path: safeLogPath(req.originalUrl),
       status,
       result,
       reason: null,
