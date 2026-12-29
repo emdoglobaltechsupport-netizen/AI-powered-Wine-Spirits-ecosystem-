@@ -12,7 +12,9 @@ const REDACTED = '[REDACTED]';
 const MAX_DEPTH = 4;
 
 const SENSITIVE_KEY = /(pass(word|phrase)?|secret|token|api[_-]?key|auth(orization)?|cookie|credential|dsn|database[_-]?url|private[_-]?key|signature|client[_-]?secret)/i;
-const URL_CREDENTIALS = /([a-z][a-z0-9+.-]*:\/\/)([^/\s:@]+):([^/\s@]+)@/gi;
+// Explicit scheme allowlist avoids an ambiguous [a-z0-9+.-]* prefix that can
+// backtrack quadratically on long untrusted strings without '://'.
+const URL_CREDENTIALS = /((?:postgres(?:ql)?|mysql|mariadb|mongodb(?:\+srv)?|rediss?|amqps?|https?|wss?):\/\/)([^/\s:@]+):([^/\s@]+)@/gi;
 const BEARER = /(Bearer\s+)[A-Za-z0-9._~+/=-]+/gi;
 const SECRET_KEY_SUFFIX = /(password|passwd|secret|token|api[_-]?key|authorization|auth|client[_-]?secret|access[_-]?token|refresh[_-]?token)$/i;
 const VALUE_DELIMITER = /[\s,;"'}]/;
