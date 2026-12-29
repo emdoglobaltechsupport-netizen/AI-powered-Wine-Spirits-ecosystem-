@@ -45,15 +45,20 @@ for (const check of contribution.requiredChecks ?? []) {
 }
 const enforcement = policy.githubEnforcement ?? {};
 if (enforcement.visibility !== 'public' || enforcement.defaultBranch !== 'main' ||
-    enforcement.verifiedOn !== '2026-11-25') {
+    enforcement.verifiedOn !== '2026-12-29') {
   fail('GitHub enforcement metadata drifted from the verified public-repository baseline');
 }
 const protection = enforcement.branchProtection ?? {};
 if (protection.enabled !== true || protection.strictRequiredChecks !== true ||
-    protection.requiredCheckCount !== 15 || protection.enforceAdmins !== false ||
-    protection.requiredApprovingReviewCount !== 1 || protection.allowForcePushes !== false ||
-    protection.allowDeletions !== false) {
-  fail('branch protection metadata must record 15 strict checks, one review, no force pushes and no admin enforcement');
+    protection.requiredCheckCount !== 15 || protection.enforceAdmins !== true ||
+    protection.requiredSignatures !== true || protection.requiredApprovingReviewCount !== 1 ||
+    protection.allowForcePushes !== false || protection.allowDeletions !== false) {
+  fail('branch protection metadata must record 15 strict checks, one review, signed commits, admin enforcement and no force pushes');
+}
+const secretScanning = enforcement.secretScanning ?? {};
+if (secretScanning.enabled !== true || secretScanning.pushProtection !== true ||
+    secretScanning.validityChecks !== false || secretScanning.nonProviderPatterns !== false) {
+  fail('secret scanning metadata must record enabled scanning with push protection and documented advanced-check limits');
 }
 const scanning = enforcement.codeScanning ?? {};
 if (scanning.enabled !== true || scanning.setupMode !== 'advanced-workflow' ||

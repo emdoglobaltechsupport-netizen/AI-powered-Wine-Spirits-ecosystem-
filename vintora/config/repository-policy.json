@@ -32,10 +32,17 @@
       "enabled": true,
       "strictRequiredChecks": true,
       "requiredCheckCount": 15,
-      "enforceAdmins": false,
+      "enforceAdmins": true,
+      "requiredSignatures": true,
       "requiredApprovingReviewCount": 1,
       "allowForcePushes": false,
       "allowDeletions": false
+    },
+    "secretScanning": {
+      "enabled": true,
+      "pushProtection": true,
+      "validityChecks": false,
+      "nonProviderPatterns": false
     },
     "codeScanning": {
       "enabled": true,
@@ -44,7 +51,7 @@
       "advancedSetupWorkflow": ".github/workflows/ci-security.yml",
       "sarifUploadsBlocking": true
     },
-    "verifiedOn": "2026-11-25",
+    "verifiedOn": "2026-12-29",
     "evidenceRef": "https://github.com/emdoglobaltechsupport-netizen/AI-powered-Wine-Spirits-ecosystem-/actions/runs/45814305703"
   },
   "rejectionRules": [
@@ -82,7 +89,7 @@
   ],
   "evidenceGaps": [
     "No named individual holds the policy owner or approver role in this workspace.",
-    "Branch protection with 15 required Phase 1 checks and code scanning are enabled on the public repository, but no GitHub DCO app or independent reviewer is configured; DCO sign-off and distinct-review approval remain policy checks rather than enforced repository settings.",
+    "Branch protection with 15 strict Phase 1 checks, admin enforcement, required signed commits and one approving review are enabled, along with secret scanning, push protection and advanced code scanning. A GitHub DCO app, signing-key provisioning and an independent reviewer remain unconfigured; distinct human ownership and DCO app enforcement are not yet evidenced.",
     "No contributor signature, asset provenance record or third-party asset submission has been attached."
   ]
 }
