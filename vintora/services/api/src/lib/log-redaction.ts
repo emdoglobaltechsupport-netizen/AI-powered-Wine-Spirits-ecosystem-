@@ -14,13 +14,58 @@ const MAX_DEPTH = 4;
 const SENSITIVE_KEY = /(pass(word|phrase)?|secret|token|api[_-]?key|auth(orization)?|cookie|credential|dsn|database[_-]?url|private[_-]?key|signature|client[_-]?secret)/i;
 const URL_CREDENTIALS = /([a-z][a-z0-9+.-]*:\/\/)([^/\s:@]+):([^/\s@]+)@/gi;
 const BEARER = /(Bearer\s+)[A-Za-z0-9._~+/=-]+/gi;
-const INLINE_SECRET = /((?:password|passwd|secret|token|api[_-]?key|authorization|client[_-]?secret|access[_-]?token|refresh[_-]?token)\s*[:=]\s*)("[^"]*"|'[^']*'|[^\s,;"'}]+)/gi;
+const SECRET_KEY_SUFFIX = /(password|passwd|secret|token|api[_-]?key|authorization|auth|client[_-]?secret|access[_-]?token|refresh[_-]?token)$/i;
+const VALUE_DELIMITER = /[\s,;"'}]/;
+
+/**
+ * Linear scan for `key: value` or `key=value` secrets. Avoids nested
+ * quantifiers so untrusted log text cannot trigger polynomial backtracking.
+ */
+function redactInlineSecrets(text: string): string {
+  const parts: string[] = [];
+  let emitted = 0;
+  let index = 0;
+  while (index < text.length) {
+    const char = text[index];
+    if (char !== ':' && char !== '=') {
+      index += 1;
+      continue;
+    }
+    const preceding = text.slice(Math.max(0, index - 48), index);
+    const key = preceding.match(/[\w-]+$/)?.[0] ?? '';
+    if (!key || !SECRET_KEY_SUFFIX.test(key)) {
+      index += 1;
+      continue;
+    }
+    let valueStart = index + 1;
+    while (valueStart < text.length && (text[valueStart] === ' ' || text[valueStart] === '\t')) valueStart += 1;
+    let valueEnd = valueStart;
+    if (text[valueStart] === '"' || text[valueStart] === "'") {
+      const quote = text[valueStart];
+      valueEnd += 1;
+      while (valueEnd < text.length && text[valueEnd] !== quote) valueEnd += 1;
+      if (valueEnd < text.length) valueEnd += 1;
+    } else {
+      while (valueEnd < text.length && !VALUE_DELIMITER.test(text.charAt(valueEnd))) valueEnd += 1;
+    }
+    if (valueEnd <= valueStart) {
+      index += 1;
+      continue;
+    }
+    parts.push(text.slice(emitted, index + 1), REDACTED);
+    emitted = valueEnd;
+    index = valueEnd;
+  }
+  parts.push(text.slice(emitted));
+  return parts.join('');
+}
 
 export function redactText(value: string): string {
-  return value
-    .replace(URL_CREDENTIALS, `$1$2:${REDACTED}@`)
-    .replace(BEARER, `$1${REDACTED}`)
-    .replace(INLINE_SECRET, `$1${REDACTED}`);
+  return redactInlineSecrets(
+    value
+      .replace(URL_CREDENTIALS, `$1$2:${REDACTED}@`)
+      .replace(BEARER, `$1${REDACTED}`),
+  );
 }
 
 /** Strip query strings and path identifiers before logging a request path. */
