@@ -1,6 +1,7 @@
 import { Pool, type PoolClient, type QueryResultRow } from 'pg';
 import { config } from '../config.js';
 import { internal } from '../lib/errors.js';
+import { redactLogValue } from '../lib/log-redaction.js';
 
 /** One shared pool for the process. Never construct per-request pools. */
 export const pool = new Pool({
@@ -13,7 +14,7 @@ export const pool = new Pool({
 
 pool.on('error', (err) => {
   // An idle client error must not crash the process.
-  console.error('[db] unexpected idle client error', err);
+  console.error('[db] unexpected idle client error', redactLogValue(err));
 });
 
 export async function query<T extends QueryResultRow = QueryResultRow>(
@@ -24,7 +25,7 @@ export async function query<T extends QueryResultRow = QueryResultRow>(
     const result = await pool.query<T>(text, params as unknown[]);
     return result.rows;
   } catch (err) {
-    console.error('[db] query failed', { text, err });
+    console.error('[db] query failed', redactLogValue({ text, err }));
     throw internal('Database query failed');
   }
 }
