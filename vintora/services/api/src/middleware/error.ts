@@ -2,6 +2,7 @@ import type { Request, Response, NextFunction } from 'express';
 import { ZodError } from 'zod';
 import { config } from '../config.js';
 import { AppError, internal } from '../lib/errors.js';
+import { redactLogValue, safeLogPath } from '../lib/log-redaction.js';
 
 interface PgLikeError {
   code?: string;
@@ -66,14 +67,14 @@ export function errorHandler(err: unknown, req: Request, res: Response, _next: N
   }
 
   const failure = internal();
-  console.error('[error]', {
+  console.error('[error]', redactLogValue({
     requestId: req.id,
     method: req.method,
-    path: req.originalUrl,
+    path: safeLogPath(req.originalUrl),
     name: err instanceof Error ? err.name : 'UnknownError',
     message: err instanceof Error ? err.message : String(err),
     stack: config.isProduction ? undefined : err instanceof Error ? err.stack : undefined,
-  });
+  }));
   res.status(failure.status).json({
     error: failure.code,
     message: failure.message,

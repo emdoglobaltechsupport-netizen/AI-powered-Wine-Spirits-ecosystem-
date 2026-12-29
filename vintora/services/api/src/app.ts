@@ -7,6 +7,7 @@ import { requestId } from './middleware/request.js';
 import { apiVersion } from './middleware/version.js';
 import { rateLimit as expressRateLimit } from 'express-rate-limit';
 import { auditRequests } from './middleware/audit.js';
+import { securityHeaders } from './middleware/security-headers.js';
 import { errorHandler, notFoundHandler } from './middleware/error.js';
 import { tooMany } from './lib/errors.js';
 import { authRouter } from './modules/auth/auth.routes.js';
@@ -27,6 +28,7 @@ const prototypeDir = fileURLToPath(new URL('../../../apps/prototype/', import.me
 const indexPath = `${prototypeDir}index.html`;
 
 app.disable('x-powered-by');
+app.use(securityHeaders);
 app.use(cors({
   origin: config.WEB_ORIGIN.split(',').map((s) => s.trim()),
   credentials: true,
